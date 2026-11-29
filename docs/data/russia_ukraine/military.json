@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-11-28T20:01:27+00:00",
+  "updated": "2026-11-29T07:27:40+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
   },
   "kpis": {
-    "events_total": 1344,
-    "events_unlocated": 3852,
-    "events_7d": 39,
-    "events_prev_7d": 86,
+    "events_total": 1346,
+    "events_unlocated": 3857,
+    "events_7d": 35,
+    "events_prev_7d": 91,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1566,29 +1566,18 @@
       "infrastructure": 1,
       "air_defense": 0,
       "anomaly": false
+    },
+    {
+      "date": "2026-11-29",
+      "total": 2,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-13",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "With Russia's strikes in Ukraine and hybrid war in Europe, Kyiv's allies face heightened uncertainty",
-      "source": "Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaW9XZDg4Q2w0SFZoR3lNaDVmcGlKYW4wM2xOZVl6ZVJ2RXZtZHVJUXpKYnBFZk1MelJVYVVlbnh0VjhvcFZzUmw2RVZBNHJOaXhYTEw0ZEVoLWNnVzhFREQwSk5zOGFzYlJ5NUJEMUJGX2hBc1p6RVpvSEhsalB0N1d5ZXc2a3QtNFBibm1LaGNKQTFTYkFJcjE2WW5BQ0k2UjBOZlRGWEJYem5ldDZUMWFOT3Z2bVFZNGhyMGQ2cHhud19ZTzF5dElfYnJjSlVNNUVCSDBMY0lqcWdYMWpJMFZ2dWhuWUJYNVFZM0lWcHJyYjRiQmpjRmJzSWNyRWozRUpF?oc=5"
-    },
-    {
-      "date": "2026-08-13",
-      "type": "infrastructure",
-      "place": "Novorossiysk",
-      "lat": 44.7239,
-      "lon": 37.7708,
-      "title": "Ukraine attacks key Russian grain terminal on Black Sea port",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/8/13/13-08-sv-ukraine-russia-grain-attack-ur?traffic_source=rss"
-    },
     {
       "date": "2026-08-13",
       "type": "strike",
@@ -10568,12 +10557,32 @@
       "title": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTi0xSXdTODFvVE5QNm80b0NGN2Juc0Fnc2twOXVOYlNjZlF0SjVtaE9WWUtHemJlemVHRmxWTEhic2ZwYTJpTWp4VzQtSEVhQ2VRWjZaSzZUbVhvbl9KaVFjSlYwZE1zZHlMNC1WamYxY0tpSG1JTDEyNnRkblJ5OHo5QldWZWtITkdBdXIwUkVMX19tR24tUHIwSndiYWJpdG1aTE9Xd3pIQVFkS2VCZUNmRHlFZ1BxRHFfWWd2eG43YmxjLVRIcEZXei1Nc1JKTGx0VUlsUXpMazYyZ3J1cjFHa0Y?oc=5"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "infrastructure",
+      "place": "Chernihiv",
+      "lat": 51.4982,
+      "lon": 31.2893,
+      "title": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ukraine-war-briefing-kyiv-restricts-media-reporting-of-damage-to-key-infrastructure-from-russian-strikes"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 106
+      "count": 105
     },
     {
       "place": "Kerch",
@@ -10581,7 +10590,7 @@
     },
     {
       "place": "Moscow",
-      "count": 26
+      "count": 22
     },
     {
       "place": "Zaporizhzhia",
@@ -10589,11 +10598,11 @@
     },
     {
       "place": "Dnipro",
-      "count": 18
+      "count": 12
     },
     {
       "place": "Kherson",
-      "count": 13
+      "count": 11
     },
     {
       "place": "Odesa",

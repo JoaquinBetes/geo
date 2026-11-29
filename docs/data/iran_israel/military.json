@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-11-28T20:01:37+00:00",
+  "updated": "2026-11-29T07:27:50+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
   },
   "kpis": {
-    "events_total": 664,
-    "events_unlocated": 3569,
-    "events_7d": 15,
-    "events_prev_7d": 25,
+    "events_total": 666,
+    "events_unlocated": 3575,
+    "events_7d": 13,
+    "events_prev_7d": 23,
     "hottest_place": "Jerusalem"
   },
   "daily": [
@@ -1121,8 +1121,8 @@
     },
     {
       "date": "2026-11-02",
-      "total": 1,
-      "strike": 0,
+      "total": 2,
+      "strike": 1,
       "ground": 1,
       "infrastructure": 0,
       "air_defense": 0,
@@ -1328,8 +1328,8 @@
     },
     {
       "date": "2026-11-28",
-      "total": 1,
-      "strike": 1,
+      "total": 2,
+      "strike": 2,
       "ground": 0,
       "infrastructure": 0,
       "air_defense": 0,
@@ -1337,16 +1337,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-06-01",
-      "type": "strike",
-      "place": "Beirut",
-      "lat": 33.8938,
-      "lon": 35.5018,
-      "title": "Iran threatens retaliation over US blockade as Israel warns of Beirut strikes",
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNjdkREVZd21GTGQzRTVZWDNITzNGa0ZEN0xhZVN0NExHNEp4YTAxd1Fia3FiTjVyX2lHZUl0dzJQQmg4VFpjbzVaS3BNOEl5dkp4aEpHM2NTdmhwY0wxT3NQaHVEZWxEMmNwRTdLYmFQMnNwZU92MTk1WEl3czQwRWtn0gGHAUFVX3lxTFBfbXc5dzhwVTBKbjNJOE1TOV9nVmhuX0VxcmxoTHQ5UWVvMHVhNjJ4Y1Rtci04Qm5UZGZOaDhyUVczZE10MElyOGpxUlBnQzJINDk4S1BvWUlEWlBNNmdrcGdDTEJuLTk5bVlmNlpfeXNYRmhUS3RiZWdhMGtZVmZ2VmZ5V0VBSQ?oc=5"
-    },
     {
       "date": "2026-06-06",
       "type": "ground",
@@ -7228,6 +7218,16 @@
       "url": "https://www.aljazeera.com/news/2026/11/2/how-would-tehran-respond-if-the-us-and-israel-bomb-iran?traffic_source=rss"
     },
     {
+      "date": "2026-11-02",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "U.S. strikes Iranian targets in Strait of Hormuz, U.S. official tells AP",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FkMV9JOHY2cHB3NVNoR2x6Q0VjUzh2SkY4VWpPaURPTE91LTdYZkxhai1FcTVYWUpVaFNoQXZRTXd2YnFfTTFkOW1jOEh0N3RleHg1VUVmVU1pM3d1Tjhrb01sQkl6RjNpUldyN0RkQ1U3eWZtR1RGWUpucWd2WjBvM0Q1WmZuUWZKeFU5bkRfVG15UnBnUU90MDc1V203NHNvVllWSdIBrAFBVV95cUxPaDZhTVQ5c3ZVTHhNZmlYajZuVXNxU25aV3V1elZ6WXFqU1VEM0ZhM0p1UU1icTFzaExrelZJQUh2UHNSV1ZFRi03amJEQnh1ZmtyN3Y3QVNWWHpsaEVHa0dpM1VXcVNnN1hfQnItcFZDU0FaNkRKY3JoOHRtT0F2NTVJZThvRVEwU1B3eEloaVhVcnJCTXpJVk54QnN5X2xLMkxHRHdxejNkX3dm?oc=5"
+    },
+    {
       "date": "2026-11-03",
       "type": "strike",
       "place": "Strait of Hormuz",
@@ -7966,12 +7966,22 @@
       "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+    },
+    {
+      "date": "2026-11-28",
+      "type": "strike",
+      "place": "Jerusalem",
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "title": "Pompeo says US Iran blockade will spark escalation with Israel, new US strikes",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52dkVtZENUcnVDa1h2b0o0YkkzZXowWGVxV1FOWEhHYl9mUl9oVG9rVXRVMHY5eVJkWFYzVmlJTkdTdHBoT1VyZFl3TmRWQ2dwN0VSUFJRNUl2aEprN3UyLVJCbXQ?oc=5"
     }
   ],
   "top_places": [
     {
       "place": "Jerusalem",
-      "count": 27
+      "count": 28
     },
     {
       "place": "Strait of Hormuz",

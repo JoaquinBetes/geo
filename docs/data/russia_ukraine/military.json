@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-11-29T20:30:58+00:00",
+  "updated": "2026-11-30T08:22:10+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
   },
   "kpis": {
-    "events_total": 1351,
-    "events_unlocated": 3868,
-    "events_7d": 40,
-    "events_prev_7d": 91,
+    "events_total": 1354,
+    "events_unlocated": 3878,
+    "events_7d": 32,
+    "events_prev_7d": 95,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1569,45 +1569,24 @@
     },
     {
       "date": "2026-11-29",
-      "total": 7,
-      "strike": 6,
+      "total": 9,
+      "strike": 8,
       "ground": 0,
       "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-11-30",
+      "total": 1,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-14",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Patriot missiles have been a godsend for Ukraine against Putin, but they’re running out. Kyiv needs help and fast | Jack Watling",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmtRcWFrZ1F3ajg5N00tNFhEbldrd1MwU0REVnhNR2lNdE0xU2J0WXQ5NktZMFpXcl8xMlEzUlZZQW94WnloNGhySjkwZG5qRWJxam4tRGZWUjE4SVdrWk0tY2hvRmFhYy16X0pUczNQOG9BemZoRW41eXNpN1hZVzY1a1plWEZIbllNTGZ3Nkx5NlRPdVdWb19acGhrWWRPd2Nlc21hcXRhWE8zNnpMZUJrWQ?oc=5"
-    },
-    {
-      "date": "2026-08-14",
-      "type": "strike",
-      "place": "Dnipro",
-      "lat": 48.4647,
-      "lon": 35.0462,
-      "title": "Russian ballistic attacks intensify as Kyiv claims Dnipropetrovsk advance",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/8/14/ukraine-liberates-dnipropetrovsk-as-russia-intensifies-missile-attacks?traffic_source=rss"
-    },
-    {
-      "date": "2026-08-14",
-      "type": "infrastructure",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Russia says hit Ukrainian railway and port facilities in new strikes",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/8/14/russia-says-hit-ukrainian-railway-and-port-facilities-in-new-strikes?traffic_source=rss"
-    },
     {
       "date": "2026-08-14",
       "type": "strike",
@@ -10577,12 +10556,42 @@
       "title": "Russia claims over 1,000 Ukrainian drones downed in one night as fires rage across industrial towns",
       "source": "The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORjJXZ0c3YVFsS3o1NllrVkhFUUlJVGZYQjNEYVR1c19HaTJzWml2SlBSWHdXcktvcnRFVFFFODloZWJvSjJ0SFl2SEI0TXRvNDZPamVEZkpNMlYtTTh4bHdja2dLMkVRdnRnbWVIUnNBTzFlMGZLUUpaOWVUNVRYV1pSaDNhNkh5WERkeExPVmJidEpfYWMxZ2taQ0Fsbi1iVG82UmRSN1FrVWpxekJTVFlySWJkcDFiaUliN0oyZ0k0NkNrdF9R?oc=5"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "strike",
+      "place": "Moscow",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "title": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
+      "source": "Japan Today",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUdHbkdybEdWemFzSE9WVlRvQzZRNjhJTjVrTUJUSWFUYTh1UTZGWG9Yd1psQXRLTGItcjJ0UkV4N0JPbFltajdRQzEwQmlYSG1KWllpYTRWWUVnQlhUZHF6bDZtR0l0S1B2SGRyd09aemNPcGk3alczbEhNZzhOVDZRV05XbjdwNkV1UDhYWHMwZWZsZnlnMm5Xb3o5VlZ6S0xDWWQ0RElJSVA3WUdmXzZXOC1uU0wyLURvTWpibUtiY1VkdkpUcA?oc=5"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Russia attacked Ukraine with over 3,500 drones, bombs, missiles in past week, Zelensky says",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjAzck1GRGZZOXdlYTlkUEY5TUpyVXZlWWlyNTFxRmdqeXRvbnhuWURHbkNCdXhqUUh2Y0FPb2ZwX2V5eWNsTjlxdWdvd2JDbjA5ZGxSSl8xSk01emtXSW80OFJ4bjN2MnBGNnR0LUdzWTJEa05BTHYxQVRIWTRFbm1EM18xenk4eXlQLVMzTTlmTmUwemJueEdfYndHY3lldkRURk1CdlZ6ek94SmpqVVlVZ3gzNlhH?oc=5"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "strike",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/nov/30/ukraine-war-briefing-russian-attacks-kill-five"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 107
+      "count": 104
     },
     {
       "place": "Kerch",
@@ -10594,15 +10603,15 @@
     },
     {
       "place": "Zaporizhzhia",
-      "count": 19
-    },
-    {
-      "place": "Dnipro",
-      "count": 12
+      "count": 20
     },
     {
       "place": "Kherson",
       "count": 11
+    },
+    {
+      "place": "Dnipro",
+      "count": 8
     },
     {
       "place": "Odesa",

@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-11-30T08:22:10+00:00",
+  "updated": "2026-12-01T02:02:37+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-11-30"
+    "to": "2026-12-01"
   },
   "kpis": {
-    "events_total": 1354,
-    "events_unlocated": 3878,
-    "events_7d": 32,
-    "events_prev_7d": 95,
+    "events_total": 1362,
+    "events_unlocated": 3889,
+    "events_7d": 37,
+    "events_prev_7d": 90,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1569,15 +1569,24 @@
     },
     {
       "date": "2026-11-29",
-      "total": 9,
-      "strike": 8,
-      "ground": 0,
+      "total": 11,
+      "strike": 9,
+      "ground": 1,
       "infrastructure": 1,
       "air_defense": 0,
       "anomaly": false
     },
     {
       "date": "2026-11-30",
+      "total": 6,
+      "strike": 2,
+      "ground": 2,
+      "infrastructure": 2,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-01",
       "total": 1,
       "strike": 1,
       "ground": 0,
@@ -1587,86 +1596,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-08-14",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Patriot missiles have been a godsend for Ukraine against Putin, but they’re running out. Kyiv needs help and fast | Jack Watling",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/aug/14/patriot-missiles-ukraine-putin-kyiv-running-out-nato-danger"
-    },
-    {
-      "date": "2026-08-14",
-      "type": "ground",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Exclusive: Ukraine whispers to Trump that Russia may not capture Donbas even in 2027",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRW5Kc3ZFQ21zTC1UbUVjREdQRy1Ic2p1QVM4UC14QjFyVnpYLXBsTFVvRlRzdlJKQXpVdmp0b3h4N1Jvb3JDQnVFQ1BEczIyN3hiM051R2txYXVnQ2FMRF9qRFl5eWhCdmlGR1BWUEozbW1ncDIyOHpsb2NnQ25tZ3dUQ0VBa01JbzY4cnpBMDcyMndJakZjOFhTd2VCdzBiUWRKTnFCbXdNRnJ3MkVtaC1B?oc=5"
-    },
-    {
-      "date": "2026-08-14",
-      "type": "infrastructure",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine war latest: Strike on Russia's Ust-Luga port damages 2 processing plants, Ukraine says",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFF2cEJJXzRiSnRzclRlSERQZmp1MDZFRFE3bHBzZ2ZWcjB2Q0pqaVJfSThHcldXN1RHQ0NRdDk2dFl0S1YwVklOX21sY3NfUnNBcFB5S2RlYW5yUl9qeHJnRW9WMm5pbHhTeWhkWUZ5OGNjUGZhMFl2Smg4MGQtSzUzLXhQTFdJVXN1cnVGY3lWTzAyLTkxSFRkUl9tNVNPQmktXzk4ZTR5N2RpVGtGVGFQcHpxNjI0UWN0MA?oc=5"
-    },
-    {
-      "date": "2026-08-15",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Zelensky Signals More Deep Strikes as Ukraine ‘Blocks Off Russia’s South’",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OUXM3ODZGQTY3QXp4VHFqXzZwc2FzQkZIRXBvY0FFajBxN1BuSHpETjNFX1MxWkFuM290ZFR3RkpBSE1fbThwNE1qQQ?oc=5"
-    },
-    {
-      "date": "2026-08-15",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine reportedly strikes Russian military airbase behind ballistic missile attacks as rockets target Samara",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObG5laHk1MVVzVHFZeUFubFBqRnJlZDlYRmI3NE1MaDFSdncxTHBXOV9tYjRzR0dzdFhxVWk3R0tHZTYtYlVJTTJfOTd4WUtES0hhdlhxbkU3VmlSeGVIdE5xVEdwb2lUeV9oWUN0S2tHVTlfSHJ2YnY4OUV1UjdVSm8zNHIzY21QTjRuSTBFcGJXVjVENnduc0xxRXhQQ2VkbFhYd0dMZnlkaWFXb0hQQkJlZ2oyelo4U2xaaWFDNy1RZjdTbFY0RnBkYW03UHdoWmQ1dEpfOGE3S2c4R3c?oc=5"
-    },
-    {
-      "date": "2026-08-15",
-      "type": "infrastructure",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine war briefing: Zelenskyy warns Egypt of food supply threat caused by Russian strikes in Black Sea",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/aug/15/ukraine-war-briefing-zelenskyy-warns-egypt-of-food-supply-threat-caused-by-russian-strikes-in-black-sea"
-    },
-    {
-      "date": "2026-08-15",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine-Russia war latest: Kyiv uses Flamingo missile to bomb Russian space centre",
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazVjUXgwQW1xVzdwTTdvUEp1clJnOEV4bklQTVNUbjRDSjRsTGNmN0Y0eDI0TENsZmFNT25DNDZyaDJMZ3lrdkp6OWUzTWc2bzc3eW53NlhrUFZuUmRGeUc5U2pNMHVxdGdneHc4QUlqcm4zYjFDNjlVdTd5bnViQXBMUHl6bXE1Z0dZa1cwckQwcktKMHRDR2pyQXBySktWYTJGZGJVX0ptZ2RnWjNSUzFINTY?oc=5"
-    },
-    {
-      "date": "2026-08-15",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine attacks Russia’s Samara industrial site as Kyiv ramps up long-range strikes",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmRXUWJUanJ0bkprNkxCOEtWdkVBcWxLWENyMzhDbjdSUEdSVnN1VjZFMGNmX1dfWjNNcTFPWkcwempLc01nWDB5NjB4VmtZUkplUmRBRTFmTmF4WjN1alprbW1SMGdMVHRpT2d3eW80RFpIQTRFX0JnOGJNT3RPNGFXTHloUktyZnlKUkZMVHdDNWZDdWN2VlAxUQ?oc=5"
-    },
     {
       "date": "2026-08-15",
       "type": "ground",
@@ -10578,6 +10507,26 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjAzck1GRGZZOXdlYTlkUEY5TUpyVXZlWWlyNTFxRmdqeXRvbnhuWURHbkNCdXhqUUh2Y0FPb2ZwX2V5eWNsTjlxdWdvd2JDbjA5ZGxSSl8xSk01emtXSW80OFJ4bjN2MnBGNnR0LUdzWTJEa05BTHYxQVRIWTRFbm1EM18xenk4eXlQLVMzTTlmTmUwemJueEdfYndHY3lldkRURk1CdlZ6ek94SmpqVVlVZ3gzNlhH?oc=5"
     },
     {
+      "date": "2026-11-29",
+      "type": "strike",
+      "place": "Moscow",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "title": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "ground",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine ready for ceasefire along current front line, Zelensky says",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjl1X1UzM3FncFdFMk44Y3VjOEFUdExCYU1zN3R1enJmU2JrTktxT1BqNlN4VGJCeE0zNTFLSHJ4dTI5TTVpRlI4NzFVLV9kS2psNkU1QUY0MVVFMnNuSE5ncmxQa3FDTktWMVJYY2lJbnd4VmszVkgyY2VQMXJoQWY0Rk12ak92YzhYVTlvUVNXYTBkQXpsaUtPcw?oc=5"
+    },
+    {
       "date": "2026-11-30",
       "type": "strike",
       "place": "Zaporizhzhia",
@@ -10586,24 +10535,84 @@
       "title": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/nov/30/ukraine-war-briefing-russian-attacks-kill-five"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "ground",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzA4V21DcmN6VmlHeEF0ck44SUNURGl6WHgzdjdzRktyOGk1QWh6Y0FMYmpabHluSXhNVzhFS3NpaHVNMFUwcVlickhkbmhjSnFKSlYxZER1OVdneDVpeXZfaEllZnUyaTloZUY1ZlNOMFhIeUpkek1BdW9DSUl3dHZaWG56bHl4WFUxTzJ2eGNGaDZlWC1paGxPOEItMkkxTGNGdzBkdUpWNUNyQWI2dWQ0NGl4ZTUwTHJrNQ?oc=5"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "ground",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "Ukraine repels Russian mechanized assault in Zaporizhzhia Oblast, military says",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzFWbF9zM1pHWmljSUo4dWhLdFZnR2tsdFZKOFB3X1Z1ajhTeWNKWHlIVm9mWWZLUVROUE1ycUpEQjBxN294MWVBSGdJSUk3YmlORldhdkJJYjFvbFNla2VfRE5lb1J6VV9UUFoxbnVsZjkzNWVicTdMM3VsZnhRUFRnOUUtQm5xVFBnMkdLZlp6Z3NVUXlzTVZnSHQtZmkxWDlOTXJ5V1duUXc?oc=5"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "infrastructure",
+      "place": "Kerch",
+      "lat": 45.3531,
+      "lon": 36.4545,
+      "title": "Russia Called It “Revenge” for Kerch Bridge—Ukraine Says 109 Bridge Attacks Came First",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2pQTGRGQTRPN2lRRWFVZ1dPX0hrSm1UdEhiTEIxYmJ1R1BsTEo4NlY5MjJJZVllWmJ3S21mcFlBN1lZdFNNeWpWbU1uRjlOUGJiNHRJUzBWOGJGeXJpT0lsZWtvUXlpZkpGbTZmc3JJZV9JTmtNTERJdnRBMkxsRC1EaVRJQWgxYmlfUjNrbnJTc1VYMUFjZF9wVElTVENHZEhiekFuX0NlVDVtaUdRY052V3ZRWDFvZnhVZ04xUnBRaGpXbURVWFhIWQ?oc=5"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "infrastructure",
+      "place": "Odesa",
+      "lat": 46.4825,
+      "lon": 30.7233,
+      "title": "Odesa’s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/nov/30/odesa-black-sea-blockade-vladimir-putin-city-unlivable-russia-ukraine-war-civilians"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "strike",
+      "place": "Donetsk",
+      "lat": 48.0159,
+      "lon": 37.8029,
+      "title": "Ukraine war briefing: Russia seizing displaced Ukrainians’ homes in ‘mass confiscation’, UN warns",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/01/ukraine-war-briefing-russia-seizing-displaced-ukrainians-homes-in-mass-confiscation-un-warns"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 104
+      "count": 105
     },
     {
       "place": "Kerch",
-      "count": 35
+      "count": 36
     },
     {
       "place": "Moscow",
-      "count": 25
+      "count": 26
     },
     {
       "place": "Zaporizhzhia",
-      "count": 20
+      "count": 22
     },
     {
       "place": "Kherson",
@@ -10611,11 +10620,11 @@
     },
     {
       "place": "Dnipro",
-      "count": 8
+      "count": 7
     },
     {
       "place": "Odesa",
-      "count": 6
+      "count": 7
     },
     {
       "place": "Belgorod",

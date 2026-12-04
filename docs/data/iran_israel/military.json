@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-03T07:19:57+00:00",
+  "updated": "2026-12-04T07:56:02+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
   "kpis": {
-    "events_total": 677,
-    "events_unlocated": 3666,
-    "events_7d": 16,
-    "events_prev_7d": 21,
+    "events_total": 682,
+    "events_unlocated": 3679,
+    "events_7d": 19,
+    "events_prev_7d": 19,
     "hottest_place": "Jerusalem"
   },
   "daily": [
@@ -1364,25 +1364,33 @@
     },
     {
       "date": "2026-12-02",
-      "total": 1,
-      "strike": 1,
+      "total": 3,
+      "strike": 3,
       "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-03",
+      "total": 2,
+      "strike": 0,
+      "ground": 2,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-04",
+      "total": 1,
+      "strike": 0,
+      "ground": 1,
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-06-06",
-      "type": "ground",
-      "place": "Tehran",
-      "lat": 35.6892,
-      "lon": 51.389,
-      "title": "Iran war updates: Tehran says US ‘lacks will’ for stability after clashes",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZDNOM0N5RlRpQVgzS3JNR3FFVmluU2w1dk0tRDRnRzg1UHhSbDVkNVd2aHlkSXBZc0l0MHdjcENyX3NUN3E4RTViUGxfVmNGZFFGeEN6ZGVTMWlXOFlKanZhN1ZfdE54Ykxhd3J1SkFqZ2RuVUJCN2RXZUxqZC00LTFQNUlLdkUzbzhhYzFqLWhPdmg1SjBYQUVDS2hxaVprLThyYkVWUHEydnpUbnZGU08yMUhOOXPSAbwBQVVfeXFMTWVNMkFzNGlmOXQzSTA2TDR1VmpJLWZTMlFrR193XzBQWnl5V3JWSlpLb1dDV21CdzEtSU1lSTJScDI4WC1GcDNOQ2YwdGJKR2pObzRtZHNPRnhRYTRmTkwtMmlIU25HTXpiU3hKbFRGUTlVa0FjVXp6aW9DVVBzTUY0c0JtWTVzY1YyYmVqcEZJcGdOR2ZiWUhhN0o3X19BMk5IaG5KTmsxVWFwWE9ldEY3cW9nYWlYcDg5UHQ?oc=5"
-    },
     {
       "date": "2026-06-07",
       "type": "strike",
@@ -8122,20 +8130,70 @@
       "title": "Katz accuses Eisenkot bloc of seeking minority government to thwart joint US-Israeli strike on Iran",
       "source": "The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15Y1NKbkxWUEdPLWdyS3AtQ2JjZDdzV2RlZUo1SVVvYm0tUGFQTkp6czVPMHVpSF81dVFwWGhpYlZhZnRGVmJ0X044MzFFY3c3MFVwSjYtMkxKblVaTXI5Rmxxa2NlWHBSM0hyLWRn?oc=5"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Israel was ‘a step away’ from attacking Iran: Could Tehran now strike first?",
+      "source": "Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbDNWaWYyZTdtVTY4TXpPQzdFMVRTV05EeW9WMS1EcF9HemUzV2t3eGdPeGdrR0s0bEo5UzBhVTY1bzNpbzhyMHNsTXl3X0NjYmtNSVEta0ZNcGRGNVllZkhhSVhLVnliU3pkSnJpaWhLNWs4MmNaVlkxcjdxbVdwNWNiWlNmT2ZlQmNZTkZkc0VqdXdxTjQ3b2M1cEhiZUNac0I4RlB5Szk1ZHVIZGc5ZGJnQmhGOWfSAcoBQVVfeXFMT1g4ZmZ5cV9iWXdkZFBpdmlWYjZlSS1jQTVBX0Z4UHlxRnM1eGhfRTR6akRKMzZzSm1HTnQtT2doQU1zVmU4dEhqSnQzYWxscVQybmdVTHQtQlg1dlZCcEN3aGVTTE5nTHV0ckxxTUtuc092QkR6SDdOanZmOUM3Y0IzLXF6RHRHeE1HTVY4VVMzc3p4QURSd1JwODBlMnRFWm9FeWdPN3p1dXZPTUpZQUdWMWZLRUZDODBMUTdzRlpUWTRTelo4V183dw?oc=5"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "ground",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "US-Iran fighting around Hormuz said to reach highest intensity since summer",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTFuV1drR01KY3FCX2tHam9tRFU3OVE1cWZPc054b1hNbnZuYWlvRHZHMVZwbTJIZGZWSW1mY2FWdWcxVmgtdlF0UUVLaE56bVZXZFJaSXoycHBxREotT0kyX0JmVVhqTFBFY3E2VTJUQzVSVl9zdUFjTWEycVRndTQtUXZPeDlIaHJ4OEtXYWhiREVuNVJxZWRxYW1QenVPVGQ0Yy0yc3FuUdIBrwFBVV95cUxOR2l1bDNNYzVjUS1UT0Q0NktiLUxVLUdOTjN3VmY0QkZyUl9nUGdlZmtlZTExUnJGdmRWdXphMW9yNHJlZDd2Y0N6X21xZVVYWWhWNVpaek9QdUFGMHZ0Q3NTNF9razlidVpNeFRBMjRBd0ZVblZSMUROR09kTjlRM3FDVjNoSDhWMjItX19lbHlWSFJiazJ1TjZyNzNmSElYakQ1dXBhTGVZLXloS0c0?oc=5"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "ground",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed",
+      "source": "Time Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWxQUXVLVnNoaW9DOFdzYjVtRVZvWno4dEU5RTRTb01zOFRhYkh3c0c0Wk5qdkdrbGNUaXZLOW42QkVENTU3VUNweUxfdWxEM204UnZHUmlFY3ZHdkZuNjMwUGVPS01CbWRBWTlyN0p3aWQwUk5VNExTS013ZHhjaGRVMW42U2VLUFBMQWJZOA?oc=5"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "ground",
+      "place": "Beirut",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "title": "Clashes in Beirut as Hezbollah protests enter third day",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss"
     }
   ],
   "top_places": [
     {
       "place": "Jerusalem",
-      "count": 29
-    },
-    {
-      "place": "Strait of Hormuz",
-      "count": 26
+      "count": 28
     },
     {
       "place": "Tehran",
       "count": 25
+    },
+    {
+      "place": "Strait of Hormuz",
+      "count": 24
     },
     {
       "place": "Sanaa",
@@ -8151,6 +8209,10 @@
     },
     {
       "place": "Tel Aviv",
+      "count": 1
+    },
+    {
+      "place": "Beirut",
       "count": 1
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-04T20:50:46+00:00",
+  "updated": "2026-12-05T07:45:41+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
   },
   "kpis": {
-    "events_total": 1395,
-    "events_unlocated": 3939,
-    "events_7d": 54,
-    "events_prev_7d": 47,
+    "events_total": 1397,
+    "events_unlocated": 3945,
+    "events_7d": 53,
+    "events_prev_7d": 38,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1629,29 +1629,18 @@
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
+    },
+    {
+      "date": "2026-12-05",
+      "total": 2,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-17",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine war briefing: Kyiv could hit Russia with domestic ballistic missiles in months, former defence minister says",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmE3NFdjMENoLTJEOXktZ2hFQUFlcE9MYVNnV0haQmZTcUpnLVJqTnlSSEpINlpNbDFwTnZ1bzJjV21pT3ljNkFYNWdUZnN6djhiTXhmZVJvWVROYW0zVEx6T0RFVnBpeVNoNGJwLXZfTDRaY1RydjVGYVZtRmduVGswdkhwWnBQQWlNaEpoWnZYQTYtNEtLUkRTbjFxelV0VmZzcnVpT0JfSkNXYzBNNEt4d0s4Zw?oc=5"
-    },
-    {
-      "date": "2026-08-17",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine-Russia war latest: Kyiv blows up biggest ‘Russian Amazon’ hub in massive drone attack",
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQelRzWHNFMVBHUDZPeGpleHRQa2d4cHBzT01CTlNJNE53YnZkSUNRZ3R2Q05mclVzeVkwcGFyazAzVmwwMk1ORnhCUE4zTTFmdGd5UWloaHU2eGl5eFVkZHZfR1dpcTR4ZmpJTE53R0llaHdtalJNcFlodGtLcjlJWDV5WHg5Njg5b25lZG05MlV1OTg0b0pqRkFKaW1xa2RLOXVieWgzTmZDbVcwclZZ?oc=5"
-    },
     {
       "date": "2026-08-17",
       "type": "strike",
@@ -10631,12 +10620,32 @@
       "title": "Ukraine war briefing: UK and France ridicule Russia’s transcript of alleged call, labelling it fake",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/04/ukraine-war-briefing-uk-and-france-ridicule-russias-transcript-of-alleged-call-labelling-it-fake"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "infrastructure",
+      "place": "Moscow",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "title": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 120
+      "count": 118
     },
     {
       "place": "Kerch",
@@ -10648,7 +10657,7 @@
     },
     {
       "place": "Zaporizhzhia",
-      "count": 20
+      "count": 17
     },
     {
       "place": "Odesa",
@@ -10657,10 +10666,6 @@
     {
       "place": "Dnipro",
       "count": 6
-    },
-    {
-      "place": "Belgorod",
-      "count": 3
     },
     {
       "place": "Luhansk",
@@ -10672,6 +10677,10 @@
     },
     {
       "place": "Donetsk",
+      "count": 2
+    },
+    {
+      "place": "Lviv",
       "count": 2
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-07T08:11:03+00:00",
+  "updated": "2026-12-08T02:00:10+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,14 +38,14 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
   },
   "kpis": {
-    "events_total": 701,
-    "events_unlocated": 3715,
-    "events_7d": 33,
-    "events_prev_7d": 15,
-    "hottest_place": "Strait of Hormuz"
+    "events_total": 706,
+    "events_unlocated": 3727,
+    "events_7d": 35,
+    "events_prev_7d": 16,
+    "hottest_place": "Jerusalem"
   },
   "daily": [
     {
@@ -1409,11 +1409,20 @@
     },
     {
       "date": "2026-12-07",
-      "total": 1,
-      "strike": 0,
-      "ground": 0,
+      "total": 5,
+      "strike": 3,
+      "ground": 1,
       "infrastructure": 0,
       "air_defense": 1,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-08",
+      "total": 1,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
       "anomaly": false
     }
   ],
@@ -8277,31 +8286,81 @@
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "strike",
+      "place": "Jerusalem",
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "title": "Katz claims Isaac Herzog urged Gadi Eisenkot to delay forming gov't to allow Iran strike",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaGV0MmstUFBXbW1IU2hwLW9CT3R6VUtySWRzazZOVDlFU1otalQ3SFJMN1pEWFc3RDVxTkxQc2lyTVpBSEFNY0U3XzJFbjJ1VjBZanRTNHZObEdwYl9SNFdFNURqNUxZTElKdGx3?oc=5"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXJ3ZVdGZ2s3MG15UzJSUWt4M3h2WnBZVnZ1d2ZLeVRvWUtaVzlaR1h0OHhLTjFicXRTN2hrN3JWcWFsbHhzbjBiSFJWNmpjbVVhbDgzenpOZEhTckpMamRPMzRlYnV4RkNYdnRGUFNwZENQaHRvR3VoTU5nb3UzaFhIaFFDaGstbzRyYVpsLWFFN3owYXBkQnBXdFZhbFpsNm9KRFZfYw?oc=5"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+      "source": "Ottumwa Courier",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQV2lXc3I5TXI5T2RJQU9BRnNtMmd4OGJ1am9PZVJLMHlmLWMxc3BTMDA0N1ZNaS1nOHF1QjlQanp1aW5jd2VwNkJoWENIY0c2ZFRna0dwenJLR21pSEpwb2tUX1FRUDVkbDBKejNCdHN4MEFybGdHOW5oZWZlR0o4Uk0ybUpfZDVoaU16Z1RWR2g5VFl3ZEx0alNwaTh6N2pLLUkxSWpVQ0ttLVpMRWtLNTBrQ1lpVVZrbzJiR1ZsQmZTaWZIYjlkODlxdExOQzU2UHgwemZudDRYMHpBSmpGQ1ZQVlM4c1Nna2lzdnozUXVTeGxCLWR5TEYydkV0UmJlX0hwc3NlaXQ4MGtj?oc=5"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "ground",
+      "place": "Beirut",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
     }
   ],
   "top_places": [
     {
-      "place": "Strait of Hormuz",
-      "count": 31
+      "place": "Jerusalem",
+      "count": 30
     },
     {
-      "place": "Jerusalem",
-      "count": 29
+      "place": "Strait of Hormuz",
+      "count": 30
     },
     {
       "place": "Tehran",
-      "count": 24
+      "count": 23
     },
     {
       "place": "Doha",
       "count": 3
     },
     {
-      "place": "Sanaa",
+      "place": "Damascus",
       "count": 2
     },
     {
-      "place": "Damascus",
+      "place": "Beirut",
       "count": 2
     },
     {
@@ -8309,11 +8368,11 @@
       "count": 1
     },
     {
-      "place": "Tel Aviv",
+      "place": "Sanaa",
       "count": 1
     },
     {
-      "place": "Beirut",
+      "place": "Tel Aviv",
       "count": 1
     }
   ],

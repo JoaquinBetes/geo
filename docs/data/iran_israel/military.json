@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-11T15:06:08+00:00",
+  "updated": "2026-12-12T09:34:23+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-11"
+    "to": "2026-12-12"
   },
   "kpis": {
-    "events_total": 710,
-    "events_unlocated": 3766,
-    "events_7d": 28,
-    "events_prev_7d": 19,
+    "events_total": 711,
+    "events_unlocated": 3774,
+    "events_7d": 26,
+    "events_prev_7d": 21,
     "hottest_place": "Strait of Hormuz"
   },
   "daily": [
@@ -1422,6 +1422,15 @@
       "strike": 3,
       "ground": 0,
       "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-12",
+      "total": 1,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
     }
@@ -8366,6 +8375,16 @@
       "title": "Former British ambassador smokes shisha at the Strait of Hormuz",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "strike",
+      "place": "Tabriz",
+      "lat": 38.08,
+      "lon": 46.2919,
+      "title": "Iran's New Missile Test Near Tabriz As Israel Prepares For Massive Three-Front War Drill | Watch",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOY04yZVRNZEhXSVEtOC1hU1Q0akJKR3p0UHlKUGpBMlh5Z0ZicnZpZ3BZUTBwLVdSano4NldEOTJMeEJOczA1MndKUWd1NXNVZnZTclo0SEozLWEwRmcxdWNLS216cC10aURFRTc1QmoxSTMwOXk4eFoyZmFYX1JlVXc4Z0o5ZTVTY0s0TUpXMFhWVUIzRURMTFFmemxEN3E0ZXdYcEsyQkNFOUdrQ1pQTFp2TmtQS2hjREY1aFJ5Y2R0a19LTllPUGJyZnVQaWZ0R3FpcmdWRFVaOWRiTjNpWjdwbzI4cHRnMkpaNE1sdVcxWnptME9oTlUySzZyLTFjQ2Q3V9IBigJBVV95cUxNQXlYaF9JNDZRbkdzblhvYXZYMzZLY3lYMEFQRC1RUGtDVktEUVh6V3l1V0lJUUVCLW5HS20ydmxnUEZMTE1MYUMxakN6Y0tyeHlLbUc5Z3hDcGV1WXcycGxuN1lNRVpOTHlqNGMwaWVVNExtbGNSOFlnb19rZ0MwUlRUNktydnZKLVVkclhvQzVIbXdfTGpFaGk0WXV4aUlKTGloQ2NPSnNFeTRwdkJlM0EzbElDVHFFZFZXNVFETmVnTVJuT2Z4SkN1aDdLY3daZ2NOVTBMc0FjcDN4clRxMnpnVmRGV2kyWEZOQjFmX0REOGo0UC1DSURnNzB6V2xQczVMUmJWOEFQZw?oc=5"
     }
   ],
   "top_places": [
@@ -8379,7 +8398,7 @@
     },
     {
       "place": "Tehran",
-      "count": 22
+      "count": 21
     },
     {
       "place": "Doha",
@@ -8403,6 +8422,10 @@
     },
     {
       "place": "Tel Aviv",
+      "count": 1
+    },
+    {
+      "place": "Tabriz",
       "count": 1
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-13T21:35:51+00:00",
+  "updated": "2026-12-14T14:04:17+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
   },
   "kpis": {
-    "events_total": 713,
-    "events_unlocated": 3794,
-    "events_7d": 13,
-    "events_prev_7d": 34,
+    "events_total": 718,
+    "events_unlocated": 3821,
+    "events_7d": 17,
+    "events_prev_7d": 33,
     "hottest_place": "Strait of Hormuz"
   },
   "daily": [
@@ -1436,10 +1436,19 @@
     },
     {
       "date": "2026-12-13",
-      "total": 2,
+      "total": 3,
       "strike": 0,
       "ground": 2,
       "infrastructure": 0,
+      "air_defense": 1,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-14",
+      "total": 4,
+      "strike": 3,
+      "ground": 0,
+      "infrastructure": 1,
       "air_defense": 0,
       "anomaly": false
     }
@@ -8414,6 +8423,56 @@
       "title": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "air_defense",
+      "place": "Jerusalem",
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "title": "Suspected Iranian drone intercepted before Gadi Eisenkot gov't sworn in",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1renBhV24tcmJUY0piMDJXckVnd2NfMzdGalVkTzhyLUpSbk83LUxuQXZiQzVGNXNsRW1CMXRGT2NYTVpyMXVrRHA3UXVvMWRlWmtHaXRpXzBUUUlfaTRadjVSaDJWVHplVlZoa1Jn?oc=5"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "strike",
+      "place": "Jerusalem",
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "title": "Donald Trump says choice to strike Iran is Israel's to make",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4?oc=5"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "strike",
+      "place": "Jerusalem",
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "title": "Iran Claims Strike on U.S. Base in Kuwait as Economic Pressures Mount at Home",
+      "source": "Jerusalem Center for Security and Foreign Affairs",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVhTVFFqNVdoaDdTYUduQ3BiYWM1OF9TZjdaSWJVZ1hmdVJRcGFiLUFqSk9CcVI1UERYMVB3d3VLUFBHT05mUndNRk5rbDh5T0ZZa2xBeWpMOWIxNks0TmsxdjljWmpjTWR5LTV0d2VfNkwybFhyYmdwcXl5ZjVLTVBNbDh0ZWEzT2ZkZG01SGdxenVaNGtnYlRB?oc=5"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "infrastructure",
+      "place": "Beirut",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Why has Iran struck Kuwait’s airbase again?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss"
     }
   ],
   "top_places": [
@@ -8423,11 +8482,15 @@
     },
     {
       "place": "Jerusalem",
-      "count": 27
+      "count": 30
     },
     {
       "place": "Tehran",
-      "count": 22
+      "count": 20
+    },
+    {
+      "place": "Beirut",
+      "count": 3
     },
     {
       "place": "Doha",
@@ -8435,10 +8498,6 @@
     },
     {
       "place": "Damascus",
-      "count": 2
-    },
-    {
-      "place": "Beirut",
       "count": 2
     },
     {

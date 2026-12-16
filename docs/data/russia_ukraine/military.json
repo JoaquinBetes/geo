@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-16T08:33:27+00:00",
+  "updated": "2026-12-16T21:04:03+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -48,9 +48,9 @@
     "to": "2026-12-16"
   },
   "kpis": {
-    "events_total": 1446,
-    "events_unlocated": 4092,
-    "events_7d": 31,
+    "events_total": 1449,
+    "events_unlocated": 4101,
+    "events_7d": 34,
     "events_prev_7d": 45,
     "hottest_place": "Kyiv"
   },
@@ -1731,45 +1731,15 @@
     },
     {
       "date": "2026-12-16",
-      "total": 2,
-      "strike": 2,
+      "total": 5,
+      "strike": 4,
       "ground": 0,
-      "infrastructure": 0,
+      "infrastructure": 1,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-21",
-      "type": "strike",
-      "place": "Kryvyi Rih",
-      "lat": 47.9105,
-      "lon": 33.3918,
-      "title": "Russian drone attack on busy shopping centre kills 14 in Ukraine",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/8/21/russian-drone-attack-on-busy-shopping-centre-kills-14-in-ukraine?traffic_source=rss"
-    },
-    {
-      "date": "2026-08-21",
-      "type": "infrastructure",
-      "place": "Donetsk",
-      "lat": 48.0159,
-      "lon": 37.8029,
-      "title": "Ukraine’s Shakhtar to use ex-Russian-owned Chelsea as Champions League home",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/8/21/ukraines-shakhtar-donetsk-to-play-champions-league-home-games-at-chelsea?traffic_source=rss"
-    },
-    {
-      "date": "2026-08-21",
-      "type": "strike",
-      "place": "Kryvyi Rih",
-      "lat": 47.9105,
-      "lon": 33.3918,
-      "title": "Russo-Ukrainian war, day 1640: Russia's drone strike on a Kryvyi Rih shopping center kills 15 and wounds 130, then a second wave hits the rescuers",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aTXZwdFFyWVk2VWxKQVBmUHRoenJaVTBIRDBBQ1RuUXQxTkhxdGxoSXhqTGFndEh3b2ZfRFdRdExST0t0TUlGdDJ1SkFNSkE1ckoyN3FMc0tNcU1ZZ2Jud1dTSGRUbzlieGFKV2xUR0k3b2RBOVBZ?oc=5"
-    },
     {
       "date": "2026-08-21",
       "type": "infrastructure",
@@ -10739,12 +10709,42 @@
       "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine strikes major gunpowder plant in Russia's Perm Krai, General Staff confirms",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkUzT2tJdVI0UWZ4cjhvbGp2LXE5WUpfZUJGTkxxQTF1QjhzSERiQWpWS25sNFkzMGd5Z2JKcXU1MDNkdnhwRHNwT01sLXo2OGd6dEJJZ1BlTkpNZk9qU0czeXN2bFBpbUFwYmNFN1JYTTd1U2FXVGpTSUZMZlkxam1KVW5lbVdSVE9naTBtLTFKWTg3QmRZczdXRDVfdHdPU2dz?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYm9zdTFzXzZudWNHc2loQnVWbk05enVWOUtCRWpmcmVzUDZUYjNGcUlRMncwUFFJdktHWkFNemJlZ1FZc0VVR3o1U0J2U0tjMWpkaVplVFdvT1NTRWF5WVNLQ1lhUVJ5YnVMR1I1LWNQZk1QNWg4SVg2b0dMTEN5SzJBMXh3LW9vMjFON1c2OFVuWW1yeVBqZHYyNW9GcXZvZzgw?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "infrastructure",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "‘Don’t romanticise this. This is survival’: a day in the life of the mayor of Zaporizhzhia",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/16/dont-romanticise-survival-day-life-mayor-zaporizhzhia-ukraine"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 115
+      "count": 117
     },
     {
       "place": "Kerch",
@@ -10756,7 +10756,7 @@
     },
     {
       "place": "Zaporizhzhia",
-      "count": 17
+      "count": 18
     },
     {
       "place": "Dnipro",

@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-16T08:33:40+00:00",
+  "updated": "2026-12-16T21:04:17+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -41,11 +41,11 @@
     "to": "2026-12-16"
   },
   "kpis": {
-    "events_total": 720,
-    "events_unlocated": 3849,
-    "events_7d": 10,
+    "events_total": 721,
+    "events_unlocated": 3855,
+    "events_7d": 11,
     "events_prev_7d": 33,
-    "hottest_place": "Strait of Hormuz"
+    "hottest_place": "Jerusalem"
   },
   "daily": [
     {
@@ -1456,6 +1456,15 @@
       "date": "2026-12-15",
       "total": 2,
       "strike": 2,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-16",
+      "total": 1,
+      "strike": 1,
       "ground": 0,
       "infrastructure": 0,
       "air_defense": 0,
@@ -8502,15 +8511,25 @@
       "title": "Benjamin Netanyahu slammed IDF chief Eyal Zamir over Iran strike hesitation",
       "source": "The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xamJRN09zSFNMaEt6eHBXalBReTBYc1R5VXFURWRmRUpOQmRvTEVRY045N1FReEVoQWNGeElFZl91dTQ4UVFYRldWVHZaUjJqV1dudGxObkJFanFGUVFKc0dmWnpWMmc4dWxNTndB?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "strike",
+      "place": "Jerusalem",
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss"
     }
   ],
   "top_places": [
     {
-      "place": "Strait of Hormuz",
-      "count": 29
+      "place": "Jerusalem",
+      "count": 30
     },
     {
-      "place": "Jerusalem",
+      "place": "Strait of Hormuz",
       "count": 29
     },
     {

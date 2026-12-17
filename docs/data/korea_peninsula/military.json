@@ -1,6 +1,6 @@
 {
   "id": "korea_peninsula",
-  "updated": "2026-12-17T05:52:39+00:00",
+  "updated": "2026-12-17T13:05:00+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -46,9 +46,9 @@
     "to": "2026-12-17"
   },
   "kpis": {
-    "events_total": 337,
-    "events_unlocated": 4171,
-    "events_7d": 10,
+    "events_total": 338,
+    "events_unlocated": 4182,
+    "events_7d": 11,
     "events_prev_7d": 7,
     "hottest_place": "Seoul"
   },
@@ -786,6 +786,15 @@
       "date": "2026-12-16",
       "total": 3,
       "strike": 3,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-17",
+      "total": 1,
+      "strike": 1,
       "ground": 0,
       "infrastructure": 0,
       "air_defense": 0,
@@ -4122,12 +4131,22 @@
       "title": "North Korea fires at least one ballistic missile: Seoul",
       "source": "TRT World",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JRy1rZzI4Zm9aV3hfTUhBZG9MbTF6SHhkOVc2aGlkV3RJX0FlTnpzNURoRnFhNWhnb21oSnFFVXdBTkg5bG5aUWV3UlA5RlJkSTVoLVRTTDM?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "strike",
+      "place": "Seoul",
+      "lat": 37.5665,
+      "lon": 126.978,
+      "title": "Seoul Says North Korea’s Yellow Sea Salvo Included Ballistic Missiles",
+      "source": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ZUF6RTBoYmVvaWJ2ZUh1N0dXVk9kNTg5SUxoYUpqdXJTNUM1UTg5QVUzUnc2SlJvVkhkUzVlUkdZa2NBTUZKalRCclM1bEJFNE9UYzJQdmYtUVp3QmJYSXBhMjRxQWJkVHE3Z1MtUENfODBfaEE?oc=5"
     }
   ],
   "top_places": [
     {
       "place": "Seoul",
-      "count": 18
+      "count": 19
     },
     {
       "place": "Pyongyang",

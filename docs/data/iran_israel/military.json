@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-16T21:04:17+00:00",
+  "updated": "2026-12-17T05:52:19+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,14 +38,14 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
   },
   "kpis": {
-    "events_total": 721,
-    "events_unlocated": 3855,
-    "events_7d": 11,
-    "events_prev_7d": 33,
-    "hottest_place": "Jerusalem"
+    "events_total": 724,
+    "events_unlocated": 3866,
+    "events_7d": 14,
+    "events_prev_7d": 30,
+    "hottest_place": "Strait of Hormuz"
   },
   "daily": [
     {
@@ -1463,9 +1463,9 @@
     },
     {
       "date": "2026-12-16",
-      "total": 1,
-      "strike": 1,
-      "ground": 0,
+      "total": 4,
+      "strike": 3,
+      "ground": 1,
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
@@ -8521,16 +8521,46 @@
       "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLTU0ZEJMX0ZtVFZ2UUxGUzRRelVqVi1qR3prVVk3SktCVnYwSG5nblRzQkE4ZFV0QVRreVFwN0VuZE9HSmhPMlhIbEREWWVUVDNVU2Eyb3paWHBXNEFaZ2dJU2FybUctZkg4MDhxclNwYzR2WENSU0tldi1ScEk4Q2RqS2I4WFNHaFI3alV0czB2RzJMWEF4aHVWa1pOYk1hTEZIaGpJUzhMZlRXWU1zR2pLY2ZCNXNwWC1NZWFlaWptOU80?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "ground",
+      "place": "Beirut",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZTVRxa2hpc05IaC1UWlVydjM2VlA2ZVMzeEQxRHdreTg1S1d1MVJGS3RMd2NmSjlGTjRWelo5TXIxcU1GSzFjUUVMTS1nenp0S19SdWh2ZTk?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Iran’s navy says tanker struck naval mine in Strait of Hormuz",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTBhSFEyVllFeGdtWHhlVE1tSUhJMWxGSUJsUjAzZmxRUDJ6aEZRcmt2U2VaZy1OM2xRckc5ODMwUmJjdkJiVllLOXhnMXc1OTRTSXZ1R0RVZzZDSjJ1aGhXMGw2S1hDWWNBc0o0bm9VdkRNZEdoRkNpMjVVQUR3NkQtemVXUnVtd1RrSUcxUW5QV2RVWFoyR3pSM25kcUxvTXdaYkdtTjlmZw?oc=5"
     }
   ],
   "top_places": [
     {
-      "place": "Jerusalem",
-      "count": 30
+      "place": "Strait of Hormuz",
+      "count": 31
     },
     {
-      "place": "Strait of Hormuz",
-      "count": 29
+      "place": "Jerusalem",
+      "count": 30
     },
     {
       "place": "Tehran",
@@ -8538,7 +8568,7 @@
     },
     {
       "place": "Beirut",
-      "count": 3
+      "count": 4
     },
     {
       "place": "Doha",

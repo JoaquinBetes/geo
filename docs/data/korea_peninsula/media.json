@@ -1,6 +1,6 @@
 {
   "id": "korea_peninsula",
-  "updated": "2026-12-19T12:07:35+00:00",
+  "updated": "2026-12-19T17:05:09+00:00",
   "overall_tone": -0.1976,
   "rsf_as_of": "2025 (aprox.)",
   "outlets": [
@@ -15,7 +15,7 @@
       "lat": 25.2867,
       "lon": 51.5333,
       "rsf": 84,
-      "articles": 11264,
+      "articles": 11279,
       "tone_avg": -0.255,
       "tone_delta": -0.0574
     },
@@ -30,9 +30,9 @@
       "lat": 51.5188,
       "lon": -0.144,
       "rsf": 20,
-      "articles": 4002,
-      "tone_avg": -0.2873,
-      "tone_delta": -0.0897
+      "articles": 4006,
+      "tone_avg": -0.2874,
+      "tone_delta": -0.0898
     },
     {
       "name": "NPR",
@@ -180,9 +180,9 @@
       "lat": 51.5074,
       "lon": -0.1278,
       "rsf": 20,
-      "articles": 149,
-      "tone_avg": -0.2796,
-      "tone_delta": -0.082
+      "articles": 150,
+      "tone_avg": -0.2732,
+      "tone_delta": -0.0756
     },
     {
       "name": "The Japan Times",
@@ -410,6 +410,21 @@
       "tone_delta": -0.0078
     },
     {
+      "name": "The New York Times",
+      "url": "https://www.nytimes.com",
+      "city": "Nueva York",
+      "country": "Estados Unidos",
+      "iso3": "USA",
+      "type": "privado",
+      "desc": "El diario estadounidense de referencia (familia Ochs-Sulzberger); gran despliegue de corresponsales de guerra.",
+      "lat": 40.7561,
+      "lon": -73.9903,
+      "rsf": 57,
+      "articles": 44,
+      "tone_avg": -0.2134,
+      "tone_delta": -0.0158
+    },
+    {
       "name": "Firstpost",
       "url": "https://www.firstpost.com",
       "city": "Bombay",
@@ -440,19 +455,19 @@
       "tone_delta": 0.0163
     },
     {
-      "name": "The New York Times",
-      "url": "https://www.nytimes.com",
-      "city": "Nueva York",
-      "country": "Estados Unidos",
-      "iso3": "USA",
+      "name": "Taipei Times",
+      "url": "https://www.taipeitimes.com",
+      "city": "Taipéi",
+      "country": "Taiwán",
+      "iso3": "TWN",
       "type": "privado",
-      "desc": "El diario estadounidense de referencia (familia Ochs-Sulzberger); gran despliegue de corresponsales de guerra.",
-      "lat": 40.7561,
-      "lon": -73.9903,
-      "rsf": 57,
-      "articles": 43,
-      "tone_avg": -0.2006,
-      "tone_delta": -0.003
+      "desc": "Diario taiwanés en inglés (grupo Liberty Times), línea favorable a la soberanía taiwanesa.",
+      "lat": 25.033,
+      "lon": 121.5654,
+      "rsf": 24,
+      "articles": 39,
+      "tone_avg": -0.036,
+      "tone_delta": 0.1616
     },
     {
       "name": "CBS News",
@@ -468,21 +483,6 @@
       "articles": 38,
       "tone_avg": -0.1293,
       "tone_delta": 0.0683
-    },
-    {
-      "name": "Taipei Times",
-      "url": "https://www.taipeitimes.com",
-      "city": "Taipéi",
-      "country": "Taiwán",
-      "iso3": "TWN",
-      "type": "privado",
-      "desc": "Diario taiwanés en inglés (grupo Liberty Times), línea favorable a la soberanía taiwanesa.",
-      "lat": 25.033,
-      "lon": 121.5654,
-      "rsf": 24,
-      "articles": 38,
-      "tone_avg": -0.0369,
-      "tone_delta": 0.1607
     },
     {
       "name": "UNITED24 Media",
@@ -620,6 +620,21 @@
       "tone_delta": 0.1363
     },
     {
+      "name": "Newsweek",
+      "url": "https://www.newsweek.com",
+      "city": "Nueva York",
+      "country": "Estados Unidos",
+      "iso3": "USA",
+      "type": "privado",
+      "desc": "Semanario digital de alto volumen; agregación veloz — verificar contra fuentes primarias.",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "rsf": 57,
+      "articles": 24,
+      "tone_avg": -0.0945,
+      "tone_delta": 0.1031
+    },
+    {
       "name": "The Washington Post",
       "url": "https://www.washingtonpost.com",
       "city": "Washington D.C.",
@@ -633,21 +648,6 @@
       "articles": 24,
       "tone_avg": -0.1017,
       "tone_delta": 0.0959
-    },
-    {
-      "name": "Newsweek",
-      "url": "https://www.newsweek.com",
-      "city": "Nueva York",
-      "country": "Estados Unidos",
-      "iso3": "USA",
-      "type": "privado",
-      "desc": "Semanario digital de alto volumen; agregación veloz — verificar contra fuentes primarias.",
-      "lat": 40.7128,
-      "lon": -74.006,
-      "rsf": 57,
-      "articles": 23,
-      "tone_avg": -0.0857,
-      "tone_delta": 0.1119
     },
     {
       "name": "Financial Times",
@@ -725,6 +725,21 @@
       "tone_delta": 0.0639
     },
     {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com",
+      "city": "Nueva Delhi",
+      "country": "India",
+      "iso3": "IND",
+      "type": "privado",
+      "desc": "Gran diario indio en inglés (grupo HT Media, familia Birla).",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "rsf": 151,
+      "articles": 16,
+      "tone_avg": -0.3528,
+      "tone_delta": -0.1552
+    },
+    {
       "name": "CNBC",
       "url": "https://www.cnbc.com",
       "city": "Englewood Cliffs",
@@ -753,21 +768,6 @@
       "articles": 15,
       "tone_avg": 0.0348,
       "tone_delta": 0.2324
-    },
-    {
-      "name": "Hindustan Times",
-      "url": "https://www.hindustantimes.com",
-      "city": "Nueva Delhi",
-      "country": "India",
-      "iso3": "IND",
-      "type": "privado",
-      "desc": "Gran diario indio en inglés (grupo HT Media, familia Birla).",
-      "lat": 28.6139,
-      "lon": 77.209,
-      "rsf": 151,
-      "articles": 15,
-      "tone_avg": -0.3763,
-      "tone_delta": -0.1787
     },
     {
       "name": "Daily Sabah",
@@ -1208,15 +1208,15 @@
   "by_country": {
     "QAT": {
       "outlets": 1,
-      "articles": 11264
+      "articles": 11279
     },
     "GBR": {
       "outlets": 9,
-      "articles": 4583
+      "articles": 4588
     },
     "USA": {
       "outlets": 25,
-      "articles": 2587
+      "articles": 2589
     },
     "KOR": {
       "outlets": 4,
@@ -1236,7 +1236,7 @@
     },
     "IND": {
       "outlets": 9,
-      "articles": 290
+      "articles": 291
     },
     "DEU": {
       "outlets": 1,
@@ -1252,7 +1252,7 @@
     },
     "TWN": {
       "outlets": 1,
-      "articles": 38
+      "articles": 39
     },
     "ISR": {
       "outlets": 4,
@@ -1302,7 +1302,7 @@
     },
     {
       "source": "Yahoo",
-      "articles": 209
+      "articles": 210
     },
     {
       "source": "upi.com",
@@ -1318,7 +1318,7 @@
     },
     {
       "source": "upi",
-      "articles": 122
+      "articles": 123
     },
     {
       "source": "UA.NEWS",
@@ -1341,11 +1341,11 @@
       "articles": 62
     },
     {
-      "source": "U.S. News & World Report",
-      "articles": 60
+      "source": "Türkiye Today",
+      "articles": 61
     },
     {
-      "source": "Türkiye Today",
+      "source": "U.S. News & World Report",
       "articles": 60
     },
     {
@@ -1353,7 +1353,7 @@
       "articles": 55
     }
   ],
-  "others_total": 8008,
-  "matched_articles": 21480,
-  "total_articles": 29488
+  "others_total": 8015,
+  "matched_articles": 21504,
+  "total_articles": 29519
 }

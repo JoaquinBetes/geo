@@ -2,13 +2,13 @@
   "id": "korea_peninsula",
   "name": "Corea del Norte–Corea del Sur",
   "description": "Cobertura mediática de la tensión en la península coreana",
-  "updated": "2026-12-19T17:05:09+00:00",
-  "total_articles": 29519,
-  "overall_avg": -0.1976,
+  "updated": "2026-12-19T21:18:40+00:00",
+  "total_articles": 29539,
+  "overall_avg": -0.1977,
   "distribution": {
-    "pos": 7104,
-    "neu": 7468,
-    "neg": 14947
+    "pos": 7105,
+    "neu": 7475,
+    "neg": 14959
   },
   "sources": [
     "Al Jazeera",
@@ -48,9 +48,9 @@
     "DW.com",
     "CNN",
     "Euronews.com",
+    "NBC News",
     "매일경제",
     "France 24",
-    "NBC News",
     "Seoul Economic Daily",
     "Українські Національні Новини (УНН)",
     "Inquirer.net",
@@ -141,9 +141,9 @@
     "Investing.com",
     "Lowy Institute",
     "Temple Daily Telegram",
+    "Bozeman Daily Chronicle",
     "PBS",
     "CoinDesk",
-    "Bozeman Daily Chronicle",
     "Mezha.net",
     "BigGo Finance",
     "The News International",
@@ -1634,7 +1634,9 @@
     "The Federal",
     "Mid-Day",
     "CoinCodex",
-    "WCIA.com"
+    "WCIA.com",
+    "WAFB",
+    "PressReader"
   ],
   "daily": [
     {
@@ -3367,31 +3369,31 @@
     },
     {
       "date": "2026-12-18",
-      "count": 217,
-      "avg": -0.2049,
+      "count": 219,
+      "avg": -0.203,
       "pos": 49,
-      "neu": 64,
+      "neu": 66,
       "neg": 104
     },
     {
       "date": "2026-12-19",
-      "count": 118,
-      "avg": -0.2361,
-      "pos": 22,
-      "neu": 28,
-      "neg": 68
+      "count": 136,
+      "avg": -0.2574,
+      "pos": 23,
+      "neu": 33,
+      "neg": 80
     }
   ],
   "by_source": [
     {
       "source": "Al Jazeera",
-      "count": 11279,
-      "avg": -0.255
+      "count": 11292,
+      "avg": -0.2551
     },
     {
       "source": "BBC",
-      "count": 4003,
-      "avg": -0.2873
+      "count": 4006,
+      "avg": -0.2876
     },
     {
       "source": "NPR",
@@ -3569,6 +3571,11 @@
       "avg": -0.0859
     },
     {
+      "source": "NBC News",
+      "count": 55,
+      "avg": -0.259
+    },
+    {
       "source": "매일경제",
       "count": 55,
       "avg": 0.1189
@@ -3577,11 +3584,6 @@
       "source": "France 24",
       "count": 55,
       "avg": -0.1146
-    },
-    {
-      "source": "NBC News",
-      "count": 54,
-      "avg": -0.2477
     },
     {
       "source": "Seoul Economic Daily",
@@ -4034,6 +4036,11 @@
       "avg": -0.289
     },
     {
+      "source": "Bozeman Daily Chronicle",
+      "count": 18,
+      "avg": -0.1928
+    },
+    {
       "source": "PBS",
       "count": 18,
       "avg": -0.1223
@@ -4042,11 +4049,6 @@
       "source": "CoinDesk",
       "count": 17,
       "avg": -0.1133
-    },
-    {
-      "source": "Bozeman Daily Chronicle",
-      "count": 17,
-      "avg": -0.2042
     },
     {
       "source": "Mezha.net",
@@ -11502,44 +11504,54 @@
       "source": "WCIA.com",
       "count": 1,
       "avg": -0.7783
+    },
+    {
+      "source": "WAFB",
+      "count": 1,
+      "avg": 0.0
+    },
+    {
+      "source": "PressReader",
+      "count": 1,
+      "avg": -0.6369
     }
   ],
   "top_entities": [
     {
       "name": "North Korea",
       "type": "LOCATION",
-      "count": 9903,
+      "count": 9906,
       "avg": -0.1341
     },
     {
       "name": "Donald Trump",
       "type": "PERSON",
-      "count": 2976,
-      "avg": -0.1008
+      "count": 2981,
+      "avg": -0.1014
     },
     {
       "name": "South Korea",
       "type": "LOCATION",
-      "count": 2455,
-      "avg": -0.1424
+      "count": 2457,
+      "avg": -0.1429
     },
     {
       "name": "Russia",
       "type": "LOCATION",
-      "count": 2432,
-      "avg": -0.2178
+      "count": 2433,
+      "avg": -0.2181
     },
     {
       "name": "China",
       "type": "LOCATION",
-      "count": 2056,
+      "count": 2057,
       "avg": -0.0186
     },
     {
       "name": "Kim Jong-un",
       "type": "PERSON",
-      "count": 1233,
-      "avg": -0.0341
+      "count": 1236,
+      "avg": -0.0347
     },
     {
       "name": "Japan",
@@ -11550,8 +11562,8 @@
     {
       "name": "United States",
       "type": "LOCATION",
-      "count": 706,
-      "avg": -0.1153
+      "count": 707,
+      "avg": -0.1163
     },
     {
       "name": "DMZ",
@@ -11586,6 +11598,145 @@
   ],
   "recent": [
     {
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T20:38:17+00:00",
+      "compound": -0.765,
+      "label": "negative",
+      "entities": [
+        "Donald Trump"
+      ]
+    },
+    {
+      "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+      "published": "2026-12-19T20:24:59+00:00",
+      "compound": -0.0772,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+      "published": "2026-12-19T20:02:06+00:00",
+      "compound": -0.8481,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Spotify Wrapped: How much does it know about you?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+      "published": "2026-12-19T20:00:48+00:00",
+      "compound": 0.0,
+      "label": "neutral",
+      "entities": []
+    },
+    {
+      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+      "published": "2026-12-19T19:53:00+00:00",
+      "compound": 0.34,
+      "label": "positive",
+      "entities": []
+    },
+    {
+      "title": "Why does London say Wallahi?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+      "published": "2026-12-19T19:52:46+00:00",
+      "compound": 0.0,
+      "label": "neutral",
+      "entities": []
+    },
+    {
+      "title": "Why Nigeria’s battleground state is split ahead of January elections",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "published": "2026-12-19T19:33:09+00:00",
+      "compound": -0.2144,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+      "published": "2026-12-19T19:28:57+00:00",
+      "compound": 0.0,
+      "label": "neutral",
+      "entities": []
+    },
+    {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T19:12:38+00:00",
+      "compound": -0.6808,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T19:07:20+00:00",
+      "compound": -0.3182,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+      "published": "2026-12-19T18:04:30+00:00",
+      "compound": 0.0,
+      "label": "neutral",
+      "entities": [
+        "China"
+      ]
+    },
+    {
+      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+      "published": "2026-12-19T17:52:54+00:00",
+      "compound": 0.0258,
+      "label": "neutral",
+      "entities": []
+    },
+    {
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+      "published": "2026-12-19T17:22:24+00:00",
+      "compound": -0.8519,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+      "published": "2026-12-19T17:20:20+00:00",
+      "compound": -0.9371,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "published": "2026-12-19T17:19:35+00:00",
+      "compound": -0.3612,
+      "label": "negative",
+      "entities": []
+    },
+    {
       "title": "FBI: North Korea's TraderTraitor Posed as CITA Lab",
       "source": "Briefs Finance",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbmhqSkJ0aEFFQms0NkszWDhvNk9ucEZzRVZLMXMyTGV3VnlRXzFlVVRoNGFmRk8xZzVRZkxTQjZMOXd5cTdHRjg2XzI5dURLajhNVE5Zc3N1SjRVREVQWnJFblZCZGJNVGgwR2h2LXNfd2tpUUlDaHlLOFVqUlNldUZNTFNHTkIxamtFRFgxMmVSdw?oc=5",
@@ -11595,6 +11746,15 @@
       "entities": [
         "North Korea"
       ]
+    },
+    {
+      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+      "published": "2026-12-19T16:46:55+00:00",
+      "compound": -0.9565,
+      "label": "negative",
+      "entities": []
     },
     {
       "title": "Trump says he'll meet with Kim Jong Un next year; may pull troops",
@@ -11739,6 +11899,18 @@
       "label": "negative",
       "entities": [
         "North Korea"
+      ]
+    },
+    {
+      "title": "Trump threatens South Korea over trade",
+      "source": "PressReader",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96NENZY2ZwU2I1b1Fnc0c1ZVU4bzJUQmlnb3c1SklpM1QwUHdCRzNmT2ZWQWlLTDRXVlZaX09NY0p1ZGpRN01oRHVUWEphNzhCR3JkaUNxdVhldS1QSzR4bzFySEJncDdhMkJqX1llREhuVGdlQl9JaV9US1o5bFE?oc=5",
+      "published": "2026-12-19T13:34:23+00:00",
+      "compound": -0.6369,
+      "label": "negative",
+      "entities": [
+        "Donald Trump",
+        "South Korea"
       ]
     },
     {
@@ -12016,191 +12188,6 @@
       "compound": 0.0,
       "label": "neutral",
       "entities": []
-    },
-    {
-      "title": "Japan's nuclear-sub plans hand Seoul leverage — and new risks",
-      "source": "Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0xYV2xCYTMtcjZxT2xnWXhiMUFFeEpBc0ZPZHd6c2ExZmdJbW1WUXJKdHY4SHJRT3ZFZk9Ecmp3dlBRelZ4SHZvQ0hjel9RMi1KR05xSk9fS1BwNVRCd05KaC1MSHF6M3czVXV4R0NONmxfaGhfSzVVNlp2aXBFUlowRjhuSjJDd2lEUm94a09hUC1MWVRCYjlHVWs5WXlPSjFnalYxbVNacmM?oc=5",
-      "published": "2026-12-19T09:53:20+00:00",
-      "compound": 0.4939,
-      "label": "positive",
-      "entities": [
-        "Japan"
-      ]
-    },
-    {
-      "title": "Trump expects talks with Kim Jong Un next year after failed APEC meeting",
-      "source": "Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbTZYNmcxTXFPcmNwUjBscEpxcng3eF9CeUp1cXk3NEh6V3kzV2ZZNksyZkFYbHpBZEZOV0lyWEtjb05BdkpSVV8wMkFSbXQ3TUl1SVg3eE9xRmtjODBrb0kyYTVaUktuVERCVGlFUDBESXRPZU9icnVlWm5TVFU4RGZDOHZuaDUtdFNGZHNKT1N4Wlk4QXdLWUNCeWlwbncwd215T0V1SXFiR0d1SWNqNnItODh2bDFWUmfSAb8BQVVfeXFMUG1kR1YxdEM2MHpXeng0ajRUOW02blNhMzZtZmtYd1pUSFdsNFg2Ql9JVmtXQlplM1o0RmpOVE9NQndqOHJLRUhLNVJ1NDhkYkhqRW9NaU5uNnB5OFF5ZF83VW5lY0FsNjV0d3g3eXRhd0JXazhwemoyMlNtRjJpRTUzNi1FbFBIRWFncnVxRDltd1I0d0xRVWR0dVRvOUlMd3pmYXVmODljYjE1b1VvWEwxdk9vcG93RTREWDdBbjg?oc=5",
-      "published": "2026-12-19T09:39:52+00:00",
-      "compound": -0.765,
-      "label": "negative",
-      "entities": [
-        "Kim Jong-un",
-        "Donald Trump"
-      ]
-    },
-    {
-      "title": "Trump says he hopes to meet Kim Jong Un ‘sometime’ next year",
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaFFoQVl4bnN3ZGZWNDhuRnBNYWQ5UW41M0E5X2VyS2dQUkVmMVh1T0ZfNG90cHpkUGl3U0F2Smo0MmV4MGhhM3owX3hsOXBPS0dndDd1VnZ4RVdGRVRQYjhXYjFQRDJaQ1J3RVBrbFpIQ1pEZjlINnQ3bkViOTFlWEpLTFIwaHZMX0NpOVh4LXVOSnk2QzJWMmVna1FaZlpNX3BxSDdrams5V2xiZmQySg?oc=5",
-      "published": "2026-12-19T09:33:00+00:00",
-      "compound": 0.6808,
-      "label": "positive",
-      "entities": [
-        "Kim Jong-un",
-        "Donald Trump"
-      ]
-    },
-    {
-      "title": "Trump says to meet North Korea’s Kim ‘sometime next year’",
-      "source": "Free Malaysia Today",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZk5GTmpGNG5idzhtVFRWYlpCM0piMHRRN0RVeHFzckU1Nm5PWW1RSWktUGppUko5dUI5SnVuRzQ4ZWs4M1cyS0UtblA0ajRjR2pjei1EcWVFR19Ba2hzOEFUNXk0ZnZBdjJTUTl3ejJISnB3d3o5anJvSlREUGlyQTNOWFF1ZmlEX1dNTGF1U1NxRUhOLW9IeUI4eHBOOHBnUFZBb0pHWGo2UjIwbkZ4dExyLVV3UQ?oc=5",
-      "published": "2026-12-19T09:16:16+00:00",
-      "compound": 0.5106,
-      "label": "positive",
-      "entities": [
-        "Donald Trump",
-        "North Korea"
-      ]
-    },
-    {
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-      "published": "2026-12-19T08:55:02+00:00",
-      "compound": -0.6369,
-      "label": "negative",
-      "entities": [
-        "Donald Trump",
-        "South Korea"
-      ]
-    },
-    {
-      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-      "published": "2026-12-19T08:53:59+00:00",
-      "compound": -0.93,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Outgoing UN Chief Says North Korea Got More Lenient Nuclear Treatment Than Iran",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fZ3dmQmFPQ0N1QXdMbEtzOU54S2IwYmlhZGJSdTNYT1pOXzQ4bGVKT2FqLVF2eFdzaEZab1RLZjRodUphU1F1OHNLdFBUSE0?oc=5",
-      "published": "2026-12-19T08:53:06+00:00",
-      "compound": 0.8012,
-      "label": "positive",
-      "entities": [
-        "North Korea"
-      ]
-    },
-    {
-      "title": "North Korea denounces UN human rights resolution as 'malicious slander'",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVlJMbmlaYWNyNUs1X3B0eEU5eEpXazdBaHpFa0JoanJiTExrVy1qVTMxQWFLQWloU19fdUxiME9FVGxYLWNhVmdqWW4wQzNydk9OX1hudHhYTUh5VUwwbUk2QTdNa3lEM3VWaERPQlN2djE2RXd1Rk5jUW1ZRWxYdDJoMDYtb2VMN3lxNnRjclJIS3Zibmhja3lMLWpiMkp5djhrZjlwN3R3ajVqSW5Qbw?oc=5",
-      "published": "2026-12-19T08:52:03+00:00",
-      "compound": -0.7003,
-      "label": "negative",
-      "entities": [
-        "North Korea"
-      ]
-    },
-    {
-      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-      "published": "2026-12-19T08:41:21+00:00",
-      "compound": 0.128,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "Kim Jong Un holds key year-end meeting to set North Korea’s 2027 priorities | Videos",
-      "source": "Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNamZaazE5VFFYMFMwby1nc2dmMnYzRTU3N1NHQV92LVk5S0RwbFAwek9GbnZDbXVOa0lnSHFxQ1lFSDJrVUIyRHVIYy1VWUpSTmtJWkZFT3FpaGFzNFduVkdxSFlqemk0TFVXMHBGRjZSMmtGYk5NUUpTdWFHbHEtUE53STA3VlU0RVhkY2J1VGNVREpCZGtnaGxDalRCaVRSa1ZoMmswZWtJblo1VU82Y3MtclZEUmtMNlZPcnhObldyTTg2RGl0a1RiR1JqQTDSAdQBQVVfeXFMTkFsT28wdVNkWHRsd1lOaVhWNDRkcnVHSF9GeVAtbVR6SDVQMWY1SXVJc0JNYmNBXzVobnluQ3lZZHNFN0I2a2JNeGJUdFM0b0ZSdG01YlNTT1RvUEF2d0EtclU3cVk3N1JUUUJvOFkxN2p5NWNlYVlhcGtWVk9qZDd1Rmd4WXF1YVNqSHdPTnh0dXp6T3BsXzl2ajJiQ1Z5dXJEaWZKUjgzbU5fcElZcnpUOHVQYUxYTzBUV2VmUzYySE8wOXZuNk9UNFRXWUJFRHV1Tks?oc=5",
-      "published": "2026-12-19T08:38:14+00:00",
-      "compound": 0.0,
-      "label": "neutral",
-      "entities": [
-        "Kim Jong-un",
-        "North Korea"
-      ]
-    },
-    {
-      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
-      "published": "2026-12-19T08:31:49+00:00",
-      "compound": -0.4588,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Somali refugees in the US face deportation under new plans",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-      "published": "2026-12-19T08:27:11+00:00",
-      "compound": 0.1027,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-      "published": "2026-12-19T08:11:10+00:00",
-      "compound": -0.6705,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "FBI Uncovers North Korean Hackers’ Fake Crypto Company",
-      "source": "ForkLog",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcXcxSU1JWWxJdk1EV1NTX3JNTFN6a2VfWjc4S1o0UC1hMGs3SGZjRE5LWERVeUtYRnR5NGJVTDFwdlRhOVpNSDY0TWVsYkI2UlZIR0hBYUJsZmRFU3ZlUEhLbUotdGRxZURLU2xYV0VKSFdKb0U4eTY2TzdUaTgyaHBMcw?oc=5",
-      "published": "2026-12-19T08:09:30+00:00",
-      "compound": -0.7351,
-      "label": "negative",
-      "entities": [
-        "North Korea"
-      ]
-    },
-    {
-      "title": "Crypto Hacks Surge to Record $10B in 2026, North Korea Behind 86% of Losses",
-      "source": "CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUDlIS3laT0ExUWtDSm1RSVVrVktqMngwdjhHSVdzRUJDbTNFcUJNaEh0amhjaUhMYUpFSWJ3RllvNURoalNuWHQtTXBpSWw0VGxpbHkya0JEcDhKUWg3SFF4VnRXUE80cDBHbVJLZ1hwODBqOHFtM2lKMXFKRGl1ZGFiTWRmTmRDbmNsbF8tMEdaeTg4MVpGVVUyWmxfTW9SaGVUYTdKSDVLM2drenc?oc=5",
-      "published": "2026-12-19T08:07:00+00:00",
-      "compound": -0.6597,
-      "label": "negative",
-      "entities": [
-        "North Korea"
-      ]
-    },
-    {
-      "title": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZE44R3RoZGJnSk1WamY2czR2blZJNEtQWDBtZm0tZU5lLW9uU3FySDdPM1ZUWWdXMm9MVl9hUUI3Q0p1S3F6cDBsYlJ2cGRkaEZSWnV6WThfamdHUm4yYjc1b3hXa0NoME4tdmJLT1JWRG5GWk5xX1ROTkZ0Um1BTF8tMzktMk5OSlVQN2RPMXpjTGt0R1RzenVaSHQtbkdIU2c?oc=5",
-      "published": "2026-12-19T08:00:36+00:00",
-      "compound": 0.0,
-      "label": "neutral",
-      "entities": [
-        "Kim Jong-un",
-        "Donald Trump",
-        "North Korea"
-      ]
-    },
-    {
-      "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
-      "published": "2026-12-19T07:49:57+00:00",
-      "compound": -0.3612,
-      "label": "negative",
-      "entities": [
-        "Donald Trump",
-        "United States"
-      ]
     }
   ]
 }

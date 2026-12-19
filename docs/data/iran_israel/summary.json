@@ -2,13 +2,13 @@
   "id": "iran_israel",
   "name": "Irán–Israel/EE.UU.",
   "description": "Cobertura mediática del conflicto entre Irán, Israel y Estados Unidos",
-  "updated": "2026-12-18T21:59:14+00:00",
-  "total_articles": 28440,
-  "overall_avg": -0.3139,
+  "updated": "2026-12-19T05:12:23+00:00",
+  "total_articles": 28475,
+  "overall_avg": -0.314,
   "distribution": {
-    "pos": 6200,
+    "pos": 6209,
     "neu": 4288,
-    "neg": 17952
+    "neg": 17978
   },
   "sources": [
     "Al Jazeera",
@@ -77,9 +77,9 @@
     "News18",
     "Tehran Times",
     "Mehr News Agency",
+    "The Indian Express",
     "The Hindu",
     "Washington Examiner",
-    "The Indian Express",
     "Latest news from Azerbaijan",
     "The Herald Journal",
     "Time Magazine",
@@ -2924,23 +2924,31 @@
     },
     {
       "date": "2026-12-18",
-      "count": 113,
-      "avg": -0.2453,
-      "pos": 32,
+      "count": 125,
+      "avg": -0.2438,
+      "pos": 37,
       "neu": 16,
-      "neg": 65
+      "neg": 72
+    },
+    {
+      "date": "2026-12-19",
+      "count": 23,
+      "avg": -0.441,
+      "pos": 4,
+      "neu": 0,
+      "neg": 19
     }
   ],
   "by_source": [
     {
       "source": "Al Jazeera",
-      "count": 12573,
-      "avg": -0.2744
+      "count": 12595,
+      "avg": -0.2747
     },
     {
       "source": "BBC",
-      "count": 4114,
-      "avg": -0.2849
+      "count": 4124,
+      "avg": -0.285
     },
     {
       "source": "The Times of Israel",
@@ -2949,8 +2957,8 @@
     },
     {
       "source": "NPR",
-      "count": 1137,
-      "avg": -0.2623
+      "count": 1138,
+      "avg": -0.2619
     },
     {
       "source": "The Jerusalem Post",
@@ -3009,8 +3017,8 @@
     },
     {
       "source": "i24NEWS",
-      "count": 165,
-      "avg": -0.287
+      "count": 166,
+      "avg": -0.2832
     },
     {
       "source": "TV7 Israel News",
@@ -3263,6 +3271,11 @@
       "avg": -0.4486
     },
     {
+      "source": "The Indian Express",
+      "count": 27,
+      "avg": -0.4768
+    },
+    {
       "source": "The Hindu",
       "count": 27,
       "avg": -0.4664
@@ -3271,11 +3284,6 @@
       "source": "Washington Examiner",
       "count": 27,
       "avg": -0.3822
-    },
-    {
-      "source": "The Indian Express",
-      "count": 26,
-      "avg": -0.4648
     },
     {
       "source": "Latest news from Azerbaijan",
@@ -8562,20 +8570,20 @@
     {
       "name": "Iran",
       "type": "LOCATION",
-      "count": 10844,
-      "avg": -0.4341
+      "count": 10848,
+      "avg": -0.4342
     },
     {
       "name": "Israel",
       "type": "LOCATION",
-      "count": 9403,
-      "avg": -0.3657
+      "count": 9405,
+      "avg": -0.3656
     },
     {
       "name": "Donald Trump",
       "type": "PERSON",
-      "count": 4085,
-      "avg": -0.304
+      "count": 4089,
+      "avg": -0.3043
     },
     {
       "name": "Benjamin Netanyahu",
@@ -8604,8 +8612,8 @@
     {
       "name": "Tehran",
       "type": "LOCATION",
-      "count": 842,
-      "avg": -0.5264
+      "count": 844,
+      "avg": -0.5274
     },
     {
       "name": "Saudi Arabia",
@@ -8622,8 +8630,8 @@
     {
       "name": "Hezbollah",
       "type": "ORG",
-      "count": 324,
-      "avg": -0.4059
+      "count": 325,
+      "avg": -0.4025
     },
     {
       "name": "IDF",
@@ -8681,6 +8689,331 @@
     }
   ],
   "recent": [
+    {
+      "title": "Rubio clears way to deport Somali refugees without permanent residence",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+      "published": "2026-12-19T04:57:37+00:00",
+      "compound": -0.4588,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+      "published": "2026-12-19T04:54:24+00:00",
+      "compound": -0.5478,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5",
+      "published": "2026-12-19T04:53:34+00:00",
+      "compound": -0.9545,
+      "label": "negative",
+      "entities": [
+        "Iran",
+        "Tehran"
+      ]
+    },
+    {
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T04:47:47+00:00",
+      "compound": -0.8979,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "US-Iran War Live Updates: Trump says US needs defence bill to ‘finish the job’ with Iran",
+      "source": "The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSGhOMlJHelRTU3oxSWoyZ3NkS0hDbFZGajV3UFRXVnVJVjlTWm5mRFlxNHhNMFMwNEFCNkFIdjItOUFRaTBnQVRhd0ZSa18yQXpkWUJ4LTAySURYZ1BySHA3QzdyTEp5R3ZUVVdzNm5QeGM1anJXNnZlSENvUzQ4bkExUmdZbVpSUGlMNVVYVUhISEVzeVc0TXQ5NlhhblVOSXVWUTRhNmlGNENnd2Nsck1DdkhlTE1xLVFBWlBJSGNWM1RNWU11Sk1aWW41SDRhWEM5YmYybzU0NW5HSHlETk9YMG5MMjAycGZWd3MxVmxLbFh1aWc?oc=5",
+      "published": "2026-12-19T04:45:48+00:00",
+      "compound": -0.7906,
+      "label": "negative",
+      "entities": [
+        "Donald Trump",
+        "Iran"
+      ]
+    },
+    {
+      "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+      "published": "2026-12-19T04:06:15+00:00",
+      "compound": 0.7003,
+      "label": "positive",
+      "entities": [
+        "Hezbollah"
+      ]
+    },
+    {
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T03:33:24+00:00",
+      "compound": -0.765,
+      "label": "negative",
+      "entities": [
+        "Donald Trump"
+      ]
+    },
+    {
+      "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+      "published": "2026-12-19T03:28:14+00:00",
+      "compound": -0.5106,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Bolivian teachers clash with police at rally against education reforms",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+      "published": "2026-12-19T03:16:04+00:00",
+      "compound": -0.128,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T03:10:23+00:00",
+      "compound": 0.854,
+      "label": "positive",
+      "entities": []
+    },
+    {
+      "title": "Secret burial sites found in Mexico amid outcry over missing",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+      "published": "2026-12-19T03:06:36+00:00",
+      "compound": -0.7717,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+      "published": "2026-12-19T02:44:29+00:00",
+      "compound": 0.1381,
+      "label": "positive",
+      "entities": []
+    },
+    {
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T01:58:10+00:00",
+      "compound": 0.5499,
+      "label": "positive",
+      "entities": []
+    },
+    {
+      "title": "Belgian inmates stage prison break worthy of cinema",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+      "published": "2026-12-19T01:34:42+00:00",
+      "compound": -0.8176,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+      "published": "2026-12-19T01:08:07+00:00",
+      "compound": -0.4215,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "published": "2026-12-19T00:52:41+00:00",
+      "compound": -0.6369,
+      "label": "negative",
+      "entities": [
+        "Donald Trump"
+      ]
+    },
+    {
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+      "published": "2026-12-19T00:43:17+00:00",
+      "compound": -0.9062,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:28:59+00:00",
+      "compound": -0.2617,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+      "published": "2026-12-19T00:22:17+00:00",
+      "compound": -0.9231,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:16:22+00:00",
+      "compound": -0.8225,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:12:39+00:00",
+      "compound": -0.7717,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:01:55+00:00",
+      "compound": -0.0717,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "published": "2026-12-19T00:00:00+00:00",
+      "compound": -0.9274,
+      "label": "negative",
+      "entities": [
+        "Iran",
+        "Tehran"
+      ]
+    },
+    {
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+      "published": "2026-12-18T23:55:31+00:00",
+      "compound": 0.25,
+      "label": "positive",
+      "entities": [
+        "Israel"
+      ]
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T23:54:54+00:00",
+      "compound": -0.9136,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "published": "2026-12-18T23:54:45+00:00",
+      "compound": -0.7506,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "published": "2026-12-18T23:51:57+00:00",
+      "compound": 0.128,
+      "label": "positive",
+      "entities": []
+    },
+    {
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "published": "2026-12-18T23:24:58+00:00",
+      "compound": -0.6249,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T23:01:59+00:00",
+      "compound": 0.1531,
+      "label": "positive",
+      "entities": []
+    },
+    {
+      "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+      "published": "2026-12-18T22:59:22+00:00",
+      "compound": -0.9559,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "published": "2026-12-18T22:43:57+00:00",
+      "compound": -0.128,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+      "published": "2026-12-18T22:21:51+00:00",
+      "compound": -0.2023,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "US government to extend Trump tariff refunds to small importers",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "published": "2026-12-18T22:14:40+00:00",
+      "compound": -0.1779,
+      "label": "negative",
+      "entities": [
+        "Donald Trump"
+      ]
+    },
+    {
+      "title": "China launches new remote sensing satellite",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+      "published": "2026-12-18T22:02:14+00:00",
+      "compound": 0.128,
+      "label": "positive",
+      "entities": []
+    },
     {
       "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
       "source": "Al Jazeera",
@@ -8933,345 +9266,6 @@
       "compound": 0.0,
       "label": "neutral",
       "entities": [
-        "Israel"
-      ]
-    },
-    {
-      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-      "published": "2026-12-18T16:34:30+00:00",
-      "compound": -0.7845,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "published": "2026-12-18T16:17:39+00:00",
-      "compound": -0.25,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Argentine lawmaker tears UK flag during Falklands debate",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-      "published": "2026-12-18T15:38:16+00:00",
-      "compound": -0.7003,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-      "published": "2026-12-18T15:33:47+00:00",
-      "compound": -0.8658,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-      "published": "2026-12-18T14:55:45+00:00",
-      "compound": -0.6486,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Marseille ordered to play European games in empty stadium over fan violence",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
-      "published": "2026-12-18T14:49:06+00:00",
-      "compound": -0.836,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "US man who faced nine execution dates told by judge he can walk free from court",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T14:43:54+00:00",
-      "compound": -0.3182,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T14:21:37+00:00",
-      "compound": 0.5106,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose",
-      "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
-      "published": "2026-12-18T14:18:53+00:00",
-      "compound": -0.6688,
-      "label": "negative",
-      "entities": [
-        "Iran",
-        "Israel",
-        "Jerusalem"
-      ]
-    },
-    {
-      "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5",
-      "published": "2026-12-18T13:42:04+00:00",
-      "compound": -0.891,
-      "label": "negative",
-      "entities": [
-        "Iran"
-      ]
-    },
-    {
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T12:49:23+00:00",
-      "compound": -0.6486,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "IRGC Commander Blames US, Israel, Monarchists and “Hypocrites” for January Protest Killings",
-      "source": "IranWire",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzU2eXlzN3JycVc1dEdDTU5DY1M2ZTR0SHhBRHlhNXlETjI5SUhMME1kSFBST0ZYMVpZMG5nMk5ORXZzLVlidGROYkNYUm93TERfd3BOM1RQSzA4TGJEODg5RWFOVGZYeUZvV0xZV3pWVHd3LWVoRmJxTXFyb3gtb0JrUG05S0N0Vzk5NU9kUS1KWGk2SWhNX25seVE4RE16Tmt1UlJFaVppbHkxU3BCcGNtY1htUnJvTTd4OXMwSzltZw?oc=5",
-      "published": "2026-12-18T12:44:42+00:00",
-      "compound": -0.9545,
-      "label": "negative",
-      "entities": [
-        "IRGC",
-        "Israel"
-      ]
-    },
-    {
-      "title": "German states back commission to assess possible AfD ban",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T12:44:35+00:00",
-      "compound": -0.7964,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T12:34:50+00:00",
-      "compound": -0.7184,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Iran will not back down, seeks dignified end to war, says FM Araghchi",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHlaQTRwMzBSR3pqaWhqRDV3VUtuWXVGTjR5clYxUmg5UnFSXzZMWk1DbHRRaWV5SllhTmZBaWNCcHNmc0JXZjRDYTVCaTRMVnVGajlZVUxhdWtnQU9WaVNPekNDN3RwQTI5aUFpQjNfUkh4M2ZOQzV3OE1JUW1JVHR4S00wdXB2TkhoOXhmZThmSXdXeE5RZnBKMGVLME01WmRnekpDSVBsLXM1TzZVQTJHYmpMbmphSGJWcGJmOA?oc=5",
-      "published": "2026-12-18T12:31:36+00:00",
-      "compound": -0.34,
-      "label": "negative",
-      "entities": [
-        "Iran"
-      ]
-    },
-    {
-      "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
-      "published": "2026-12-18T12:31:23+00:00",
-      "compound": 0.802,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-      "published": "2026-12-18T12:30:46+00:00",
-      "compound": -0.4588,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-      "published": "2026-12-18T12:17:57+00:00",
-      "compound": -0.6486,
-      "label": "negative",
-      "entities": [
-        "Israel"
-      ]
-    },
-    {
-      "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
-      "published": "2026-12-18T12:07:17+00:00",
-      "compound": -0.1027,
-      "label": "negative",
-      "entities": [
-        "Israel"
-      ]
-    },
-    {
-      "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-      "published": "2026-12-18T12:06:21+00:00",
-      "compound": 0.2732,
-      "label": "positive",
-      "entities": [
-        "Israel"
-      ]
-    },
-    {
-      "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
-      "published": "2026-12-18T12:01:00+00:00",
-      "compound": -0.5837,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T11:57:00+00:00",
-      "compound": -0.5719,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Israel Rejects Iran Talks, Declares Tehran No Partner for Peace",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamtvdTA1RUtfRS1CSEZEVFZYNHBSYzd2ak5jSXZaeTZDUS1YU1hHTm9sTWI2V0J3UlRPbjJXb3ZOQUFkWUlTeElZWlRWVG5YNlpZY3BsT1IwcE5qTmdSQ2RjNVpLVHc4dWtmbUxqSHI1MnB4WHhZYk5OTGhWdUV0cmluTW9TSGg1SWctRmhiaWlVTEQ3bERiWlVFQdIBmgFBVV95cUxNQW1UcVBTdGZ4bDZKY2RHTVdJZXVST0NJQUYxNHppZWE2OXBMc0M1Y29sQ2dIaU1kSHlxSUpualppR1hKaE83TEhyYXRVQlU0cl9PbW13VmZVQlZYNWk4LUloM2M1T2Jpa0NwQmkxUy1RcXJiUGhXYm5UelU5SGhRQy1DUC00V2Z2UmdTdnB4aGhNWFVIZk84Uld3?oc=5",
-      "published": "2026-12-18T11:41:00+00:00",
-      "compound": -0.4215,
-      "label": "negative",
-      "entities": [
-        "Iran",
-        "Israel",
-        "Tehran"
-      ]
-    },
-    {
-      "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-      "published": "2026-12-18T11:35:05+00:00",
-      "compound": 0.0,
-      "label": "neutral",
-      "entities": [
-        "Donald Trump"
-      ]
-    },
-    {
-      "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
-      "published": "2026-12-18T11:31:50+00:00",
-      "compound": 0.128,
-      "label": "positive",
-      "entities": [
-        "Hezbollah"
-      ]
-    },
-    {
-      "title": "Photos: Qatar marks National Day with patriotic pride and public events",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
-      "published": "2026-12-18T11:19:03+00:00",
-      "compound": 0.836,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "1-month-old baby dies from extreme cold in Gaza",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
-      "published": "2026-12-18T11:14:11+00:00",
-      "compound": -0.1027,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-      "published": "2026-12-18T11:00:00+00:00",
-      "compound": 0.0276,
-      "label": "neutral",
-      "entities": []
-    },
-    {
-      "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
-      "published": "2026-12-18T10:56:28+00:00",
-      "compound": 0.25,
-      "label": "positive",
-      "entities": [
-        "Hezbollah"
-      ]
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T10:55:10+00:00",
-      "compound": -0.8847,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-      "published": "2026-12-18T10:35:35+00:00",
-      "compound": -0.3612,
-      "label": "negative",
-      "entities": [
-        "Iran",
-        "Strait of Hormuz"
-      ]
-    },
-    {
-      "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-      "published": "2026-12-18T10:34:43+00:00",
-      "compound": -0.4019,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
-      "published": "2026-12-18T10:32:27+00:00",
-      "compound": -0.802,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Israel's Liberman, CENTCOM chief Cooper discuss Iran and Gaza plan",
-      "source": "Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTNPR1N6WVZpRjc0aDBxekhXUjNOZW1USlJuSEp0YzhtS2tCeWx2RlJ3TVZ2VURvXzR5aTFfT2J4NW9rNFlUVFZ6OFRkX1pNVzhNT1F2Ump5WnE3dE1nbFF6Rnp2UHlFdHZhYjFBanluSFlhdFZqUzlSVWstSjFxX1l6Y3RoSXhjeUZZdkNmWWZhQ3FDMG1SRVh2NVlmaEdjcXFFeC1n?oc=5",
-      "published": "2026-12-18T10:19:21+00:00",
-      "compound": 0.0,
-      "label": "neutral",
-      "entities": [
-        "Iran",
         "Israel"
       ]
     }

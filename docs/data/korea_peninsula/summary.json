@@ -2,13 +2,13 @@
   "id": "korea_peninsula",
   "name": "Corea del Norte–Corea del Sur",
   "description": "Cobertura mediática de la tensión en la península coreana",
-  "updated": "2026-12-20T17:23:00+00:00",
-  "total_articles": 29657,
-  "overall_avg": -0.1978,
+  "updated": "2026-12-20T21:37:38+00:00",
+  "total_articles": 29673,
+  "overall_avg": -0.1977,
   "distribution": {
-    "pos": 7140,
-    "neu": 7493,
-    "neg": 15024
+    "pos": 7146,
+    "neu": 7495,
+    "neg": 15032
   },
   "sources": [
     "Al Jazeera",
@@ -663,6 +663,7 @@
     "Messenger-Inquirer",
     "WBOY.com",
     "bedfordgazette.com",
+    "Medium",
     "Energy Intelligence",
     "aol.com",
     "newsweek.com",
@@ -824,6 +825,7 @@
     "NZ Herald",
     "KarloBag.eu",
     "Ticker News",
+    "PressReader",
     "Salish Current",
     "horn review",
     "GZERO Media",
@@ -1002,7 +1004,6 @@
     "smdailyjournal.com",
     "Broomfield Enterprise",
     "Crude Oil Prices Today | OilPrice.com",
-    "Medium",
     "DW",
     "Asia Pacific Foundation of Canada",
     "ValleyCentral.com",
@@ -1636,7 +1637,6 @@
     "CoinCodex",
     "WCIA.com",
     "WAFB",
-    "PressReader",
     "PrimeXBT",
     "Goa Chronicle"
   ],
@@ -3387,23 +3387,23 @@
     },
     {
       "date": "2026-12-20",
-      "count": 91,
-      "avg": -0.2191,
-      "pos": 26,
-      "neu": 13,
-      "neg": 52
+      "count": 107,
+      "avg": -0.205,
+      "pos": 32,
+      "neu": 15,
+      "neg": 60
     }
   ],
   "by_source": [
     {
       "source": "Al Jazeera",
-      "count": 11363,
+      "count": 11376,
       "avg": -0.2551
     },
     {
       "source": "BBC",
-      "count": 4019,
-      "avg": -0.2882
+      "count": 4020,
+      "avg": -0.2879
     },
     {
       "source": "NPR",
@@ -6656,6 +6656,11 @@
       "avg": 0.0
     },
     {
+      "source": "Medium",
+      "count": 2,
+      "avg": 0.3291
+    },
+    {
       "source": "Energy Intelligence",
       "count": 2,
       "avg": 0.0992
@@ -7459,6 +7464,11 @@
       "source": "Ticker News",
       "count": 2,
       "avg": 0.2287
+    },
+    {
+      "source": "PressReader",
+      "count": 2,
+      "avg": -0.6369
     },
     {
       "source": "Salish Current",
@@ -8349,11 +8359,6 @@
       "source": "Crude Oil Prices Today | OilPrice.com",
       "count": 1,
       "avg": -0.7717
-    },
-    {
-      "source": "Medium",
-      "count": 1,
-      "avg": -0.25
     },
     {
       "source": "DW",
@@ -11521,11 +11526,6 @@
       "avg": 0.0
     },
     {
-      "source": "PressReader",
-      "count": 1,
-      "avg": -0.6369
-    },
-    {
       "source": "PrimeXBT",
       "count": 1,
       "avg": 0.0
@@ -11540,20 +11540,20 @@
     {
       "name": "North Korea",
       "type": "LOCATION",
-      "count": 9927,
-      "avg": -0.1338
+      "count": 9928,
+      "avg": -0.1339
     },
     {
       "name": "Donald Trump",
       "type": "PERSON",
-      "count": 2995,
+      "count": 2998,
       "avg": -0.1022
     },
     {
       "name": "South Korea",
       "type": "LOCATION",
-      "count": 2460,
-      "avg": -0.1436
+      "count": 2461,
+      "avg": -0.1432
     },
     {
       "name": "Russia",
@@ -11582,8 +11582,8 @@
     {
       "name": "United States",
       "type": "LOCATION",
-      "count": 711,
-      "avg": -0.1164
+      "count": 712,
+      "avg": -0.1162
     },
     {
       "name": "DMZ",
@@ -11617,6 +11617,141 @@
     }
   ],
   "recent": [
+    {
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "published": "2026-12-20T21:16:55+00:00",
+      "compound": 0.3919,
+      "label": "positive",
+      "entities": []
+    },
+    {
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "published": "2026-12-20T20:47:08+00:00",
+      "compound": -0.5994,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "published": "2026-12-20T20:40:02+00:00",
+      "compound": -0.4215,
+      "label": "negative",
+      "entities": [
+        "Donald Trump"
+      ]
+    },
+    {
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "published": "2026-12-20T20:19:08+00:00",
+      "compound": 0.3612,
+      "label": "positive",
+      "entities": []
+    },
+    {
+      "title": "Trump says he’ll meet with North Korea’s leader, threatens to pull troops from South",
+      "source": "PressReader",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sSkQtbzdJcGs4TEtiMDJGdXEwUmVzaG5KOXBRVHZaRVZiWEpQbnJTck1rMnVhRjB5SkwxWlFEX3pGcW1XcnJkZG5IODlVeDBya1UybXA4eW4yTXd1cE5fTzNlRUxrMXF6X3JHZG9rV1JOTVN6ODhXQWd0Z2p3bU0?oc=5",
+      "published": "2026-12-20T20:08:03+00:00",
+      "compound": -0.6369,
+      "label": "negative",
+      "entities": [
+        "Donald Trump",
+        "North Korea"
+      ]
+    },
+    {
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "published": "2026-12-20T20:01:23+00:00",
+      "compound": -0.8074,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "published": "2026-12-20T19:32:57+00:00",
+      "compound": -0.7717,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "published": "2026-12-20T18:37:44+00:00",
+      "compound": -0.9393,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+      "published": "2026-12-20T18:33:17+00:00",
+      "compound": 0.5267,
+      "label": "positive",
+      "entities": []
+    },
+    {
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "published": "2026-12-20T18:25:29+00:00",
+      "compound": -0.6597,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "published": "2026-12-20T18:09:55+00:00",
+      "compound": -0.6486,
+      "label": "negative",
+      "entities": []
+    },
+    {
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "published": "2026-12-20T17:55:17+00:00",
+      "compound": 0.6597,
+      "label": "positive",
+      "entities": [
+        "Donald Trump"
+      ]
+    },
+    {
+      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+      "published": "2026-12-20T17:46:07+00:00",
+      "compound": 0.0,
+      "label": "neutral",
+      "entities": [
+        "United States"
+      ]
+    },
+    {
+      "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "published": "2026-12-20T17:39:17+00:00",
+      "compound": 0.0,
+      "label": "neutral",
+      "entities": []
+    },
     {
       "title": "New Yalu bridge is busy in China, quiet in North Korea",
       "source": "데일리NK",
@@ -11656,6 +11791,15 @@
       "published": "2026-12-20T16:39:47+00:00",
       "compound": 0.0,
       "label": "neutral",
+      "entities": []
+    },
+    {
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T16:23:27+00:00",
+      "compound": 0.6369,
+      "label": "positive",
       "entities": []
     },
     {
@@ -12055,141 +12199,6 @@
       "entities": [
         "United States"
       ]
-    },
-    {
-      "title": "War and poverty put pregnant women’s lives at risk in Yemen",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-      "published": "2026-12-20T10:01:03+00:00",
-      "compound": -0.7964,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-      "published": "2026-12-20T09:38:58+00:00",
-      "compound": -0.5267,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T09:37:08+00:00",
-      "compound": -0.6249,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-      "published": "2026-12-20T09:24:33+00:00",
-      "compound": -0.6249,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Belgian students protest police brutality and tuition fees",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-      "published": "2026-12-20T09:20:18+00:00",
-      "compound": -0.9001,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
-      "published": "2026-12-20T09:18:24+00:00",
-      "compound": 0.6369,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "Rhetoric vs reality: Israel’s new PR offensive",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
-      "published": "2026-12-20T09:08:59+00:00",
-      "compound": -0.7964,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Cyberattack hits Australia’s Home Affairs Department",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-      "published": "2026-12-20T09:04:55+00:00",
-      "compound": -0.1531,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "British universities can no longer take international students for granted",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
-      "published": "2026-12-20T07:47:06+00:00",
-      "compound": 0.4404,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
-      "published": "2026-12-20T07:43:34+00:00",
-      "compound": 0.3612,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
-      "published": "2026-12-20T06:59:54+00:00",
-      "compound": 0.813,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "Africa is not poor, but much of its wealth goes uncounted",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
-      "published": "2026-12-20T06:58:01+00:00",
-      "compound": 0.4266,
-      "label": "positive",
-      "entities": []
-    },
-    {
-      "title": "Mexico’s Zapatistas join march for the country’s disappeared",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
-      "published": "2026-12-20T06:57:25+00:00",
-      "compound": -0.3612,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-      "published": "2026-12-20T06:27:11+00:00",
-      "compound": -0.9062,
-      "label": "negative",
-      "entities": []
-    },
-    {
-      "title": "Heavy rain triggers powerful mudslide in Ecuador",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
-      "published": "2026-12-20T06:26:42+00:00",
-      "compound": 0.7269,
-      "label": "positive",
-      "entities": []
     }
   ]
 }

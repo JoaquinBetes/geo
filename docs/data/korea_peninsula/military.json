@@ -1,6 +1,6 @@
 {
   "id": "korea_peninsula",
-  "updated": "2026-12-21T05:41:07+00:00",
+  "updated": "2026-12-21T15:21:04+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -46,9 +46,9 @@
     "to": "2026-12-21"
   },
   "kpis": {
-    "events_total": 340,
-    "events_unlocated": 4251,
-    "events_7d": 6,
+    "events_total": 341,
+    "events_unlocated": 4258,
+    "events_7d": 7,
     "events_prev_7d": 14,
     "hottest_place": "Seoul"
   },
@@ -804,6 +804,15 @@
       "date": "2026-12-19",
       "total": 2,
       "strike": 2,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-21",
+      "total": 1,
+      "strike": 1,
       "ground": 0,
       "infrastructure": 0,
       "air_defense": 0,
@@ -4170,6 +4179,16 @@
       "title": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea",
       "source": "NBC News",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2xGb0l4eGliOWFJYnBqNkdFYjRUQlJ3cl9Dd0tZbl9FZHIybm9VZ2d4V0ZMQmtyQjNTRFZzVmMwSW5IWWJoOWU0VDVBbXhKbktVQVJPQmVsMnhxaFU0ckxZZXlpYTJ0Q2RDVE9kc2p1VnZKY0F0R2E4T3NUSUhOeloyRjNHRE1tNWpEZGtURERLek9pWG9NbmkwNVE2ejByZERVX3VzTlc2NWhXelJsenUxRFRRRU9DaHdQeTU0TTc?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "strike",
+      "place": "Pyongyang",
+      "lat": 39.0392,
+      "lon": 125.7625,
+      "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss"
     }
   ],
   "top_places": [
@@ -4179,7 +4198,7 @@
     },
     {
       "place": "Pyongyang",
-      "count": 2
+      "count": 3
     },
     {
       "place": "Yeonpyeong",

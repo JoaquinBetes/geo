@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-20T21:37:07+00:00",
+  "updated": "2026-12-21T05:40:26+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-20"
+    "to": "2026-12-21"
   },
   "kpis": {
-    "events_total": 1473,
-    "events_unlocated": 4184,
-    "events_7d": 36,
-    "events_prev_7d": 34,
+    "events_total": 1476,
+    "events_unlocated": 4192,
+    "events_7d": 37,
+    "events_prev_7d": 32,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1767,45 +1767,24 @@
     },
     {
       "date": "2026-12-20",
-      "total": 10,
+      "total": 11,
       "strike": 3,
       "ground": 0,
-      "infrastructure": 7,
+      "infrastructure": 8,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-21",
+      "total": 2,
+      "strike": 0,
+      "ground": 0,
+      "infrastructure": 2,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-24",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Andy Burnham arrives in Ukraine with plans to share UK blueprints for long-range missiles - Europe live",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/live/2026/aug/24/europe-ukraine-russia-war-kyiv-andy-burnham-volodymyr-zelenskyy-latest-news-updates"
-    },
-    {
-      "date": "2026-08-24",
-      "type": "strike",
-      "place": "Donetsk",
-      "lat": 48.0159,
-      "lon": 37.8029,
-      "title": "On Donetsk’s ‘life or death’ highway with the Khyzhak brigade – photo essay",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/artanddesign/2026/aug/24/on-donetsks-life-or-death-highway-with-the-khyzhak-brigade-photo-essay"
-    },
-    {
-      "date": "2026-08-24",
-      "type": "strike",
-      "place": "Moscow",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "title": "Minicomputers Made by Nvidia Are Powering Moscow’s A.I. Drones",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXR6ZDdGV2VzZUpUYUJETEU3SzhrVW9Ucm1jeEE4UjRJSkt5R015LWFjS3lnS2dYWktwRTZQVU94cmdoLW5xSWxVTHlnTWd6aHVoYWF6aW93RF96bU1GbFg5NjRLRS1aWml0Z3BLMjNnUk5KS2JQcENZeTBlcDQ5djRjTmdYTnpmTW9RVmk5WXNoa3N3Mm93?oc=5"
-    },
     {
       "date": "2026-08-24",
       "type": "strike",
@@ -10775,12 +10754,42 @@
       "title": "Ukraine attempted 1st ballistic missile attack on Moscow, says Russian military official",
       "source": "Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaUZ6cUxwbVJubXFsbWpHbm9MWG5NNWN6Y2hMa3c1Y3ZGZ21GOERVUlE0d29nNEtlV0QzbmZsR1pYRWtTUTFuaGlXcVpyUmdaNlNsaFYwOVk2RU8zdVBPZDJoMTlhenlwR1MyaC1GWF9OVWZQYXlNQlY2YnhITElOWFpmOHlBS3Ytb0NDaEdaQWRuQzdrNkRZRzg1dmpCVnZFaFlSbjhEVFpWRllLbUVXTXVYUXE3OWJtUFR6UVFqdV9EQlJWeUhlcmN4R1ZBTWJnRXJ5Ni1HRQ?oc=5"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "infrastructure",
+      "place": "Kerch",
+      "lat": 45.3531,
+      "lon": 36.4545,
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "infrastructure",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Russia-Ukraine war: Kyiv claims to have halted all railway traffic to Crimea after hitting Putin's bridge",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbHhhNF9xT1h0SkJ3N3hONUsxcmhjNVdUakRaWTlmaFJUbmg3YzQyRGZqZEhhX3BaazdkTjNmcF9GdDBDUVB6S1RlWm54U1V0dVpHbmpOLUlwMjVxY2U5LVliWDJKOWoyM29mbU1sWDJMZEMybTdnTEU2ZktHNEJGZnZVdDFqZmRCell1U29BeGg5MThZcUI3M0FnS3I1ZTV1STMxY0h6cVpmRHdoV2pUN2JaU3JzRUFLaGdwTFYzZmtiMjA5MjdXaG4ybjh1R2p3M0prQngtY3BVa2Z2N2JkdjNublZ4WUZOemMwNy1PYm10MnhJT09xdFpyQ0w2cG5KYlZ4S0NBR0tXd9IBjwJBVV95cUxQTTN0Q3RuWlItNlZOQ1h2bFI3MnQ1TUVrTVJiSjJQVFBINkVTeWRhSzlxZU00TUlLSHRfSFBkZWNTTWNacG5GaW40R19fdmtaMEVFUDJnWHdtSE5ReERudDFENU1Wb2RRRll5X29qTndmUFNwU3Rld1J0TThGemV6bEEzOGJVeW9JSml5ZEhrdTFoVDYzOG1jYV9hcWFTWnBJVVpyRU1HN1VjRjg1Qmd6WnpGU0hselU0amxZam5tRGU5TGNZZEpJM2ppVG5fS28yeG1QM3RoMXdnZmFfa1hFbjdBZlRBVFJUQnNLemkzNDVMcy1zemMyUHBtbWJSUF9Kd3NQdzFVTmROUEFLQ0hV?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "infrastructure",
+      "place": "Sloviansk",
+      "lat": 48.8532,
+      "lon": 37.6045,
+      "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 94
+      "count": 88
     },
     {
       "place": "Zaporizhzhia",
@@ -10788,11 +10797,11 @@
     },
     {
       "place": "Moscow",
-      "count": 21
+      "count": 19
     },
     {
       "place": "Kerch",
-      "count": 14
+      "count": 12
     },
     {
       "place": "Dnipro",

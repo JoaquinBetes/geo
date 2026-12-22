@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-22T14:00:20+00:00",
+  "updated": "2026-12-22T23:06:16+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -48,9 +48,9 @@
     "to": "2026-12-22"
   },
   "kpis": {
-    "events_total": 1492,
-    "events_unlocated": 4230,
-    "events_7d": 48,
+    "events_total": 1494,
+    "events_unlocated": 4240,
+    "events_7d": 50,
     "events_prev_7d": 33,
     "hottest_place": "Kyiv"
   },
@@ -1785,35 +1785,15 @@
     },
     {
       "date": "2026-12-22",
-      "total": 5,
-      "strike": 1,
-      "ground": 3,
+      "total": 7,
+      "strike": 2,
+      "ground": 4,
       "infrastructure": 1,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-25",
-      "type": "strike",
-      "place": "Moscow",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "title": "Kremlin denies planned talks with US envoys amid reports CIA head in Russia",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/8/25/kremlin-denies-planned-talks-with-us-envoys-amid-reports-cia-head-in-russia?traffic_source=rss"
-    },
-    {
-      "date": "2026-08-25",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine war latest: Zelensky confirms UK, France approve producing SCALP/Storm Shadow missiles in Ukraine",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObC02WWlOeTl1RGd6akNFajg1YkQ2LVdkMG1JeGJ5dDlDaVlUM1FSNWNYWGtWWkRPV09jZktUUkhyNko3Snk2SkZwYTFBYklrRnJCUm02OGx6bTcwbWtUb0tQUFdoUzFoamo0QS1rbFBHZ25QOHlRdnZQd25YRC1QVlBqSXJTNS1jLW9ycVZmc3VIWklFMWwwTDI2aTh0Q1AzTEFaNkxncmQ0ak03ZzlOeXhEeUxWbTB3YU9Balo3aEJoekNzSmNhekxkUGk?oc=5"
-    },
     {
       "date": "2026-08-25",
       "type": "strike",
@@ -10793,16 +10773,36 @@
       "title": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "ground",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Trump's peace push is giving Putin more reasons to keep fighting",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3dad0U0NlB6eUd3RXNKcW9YRlk0TkZBbG1fS0YwX3V1eThBM2dmQW13VUhGMy1zenUyc2pHNnFILU13ZDV2cWxtd0pKSnhnN29pZmZuRXJwSW9Ya21iRWlPRFNyMVdfdkZ6aHZBWHI3NE5rZ1FCbmtyN2t0TkhDY0FRajQ3MElSZWpiSVhrWllpeGxENzI0?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "strike",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 91
+      "count": 92
     },
     {
       "place": "Zaporizhzhia",
-      "count": 27
+      "count": 28
     },
     {
       "place": "Moscow",

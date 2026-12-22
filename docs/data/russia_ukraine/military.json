@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-21T15:20:27+00:00",
+  "updated": "2026-12-22T00:35:37+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
   },
   "kpis": {
-    "events_total": 1483,
-    "events_unlocated": 4199,
-    "events_7d": 44,
-    "events_prev_7d": 32,
+    "events_total": 1486,
+    "events_unlocated": 4210,
+    "events_7d": 42,
+    "events_prev_7d": 33,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -300,10 +300,10 @@
     },
     {
       "date": "2026-07-09",
-      "total": 4,
+      "total": 5,
       "strike": 2,
       "ground": 0,
-      "infrastructure": 2,
+      "infrastructure": 3,
       "air_defense": 0,
       "anomaly": false
     },
@@ -1776,35 +1776,15 @@
     },
     {
       "date": "2026-12-21",
-      "total": 9,
-      "strike": 2,
+      "total": 11,
+      "strike": 3,
       "ground": 1,
-      "infrastructure": 6,
+      "infrastructure": 7,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-24",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "The Guardian view on Britain helping Ukraine: build the weapons independence Kyiv needs | Editorial",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/aug/24/the-guardian-view-on-britain-helping-ukraine-build-the-weapons-independence-kyiv-needs"
-    },
-    {
-      "date": "2026-08-24",
-      "type": "strike",
-      "place": "Moscow",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "title": "UK PM Burnham vows support for Ukraine despite 'outrageous threats' from Russia",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/clyqypkrzq5o?at_medium=RSS&at_campaign=rss"
-    },
     {
       "date": "2026-08-25",
       "type": "infrastructure",
@@ -10784,20 +10764,40 @@
       "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "infrastructure",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVm9iTmZHV2xfU1VQTEZhYWVfRUpFUmlfdkc1MXRCeFpBcXJHS1MxbE9FWEliTlJsMzdrY3U2TzdaOThxdFlYbUVuN3NGX2VNTkNTSThlOGhJTU1hNlpBa0pmRVUwbnZERU1BMUptNkpUcEE0N08wX0YtRFE3cGFRbzZwX29kaURsTk5ZRzFwLVdTRTNRNnlRLU9ITWRmXzZIQ0FFaWgzbnBFUktyaXNhYUNNeW9DYXdIN3BqM2dNdVhfTWd5TmhHZElqYVg?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "strike",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 89
+      "count": 87
     },
     {
       "place": "Zaporizhzhia",
-      "count": 25
+      "count": 26
     },
     {
       "place": "Moscow",
-      "count": 20
+      "count": 19
     },
     {
       "place": "Kerch",
@@ -10816,15 +10816,15 @@
       "count": 3
     },
     {
-      "place": "Kryvyi Rih",
-      "count": 2
-    },
-    {
       "place": "Lviv",
       "count": 2
     },
     {
       "place": "Chernihiv",
+      "count": 2
+    },
+    {
+      "place": "Orikhiv",
       "count": 2
     }
   ],

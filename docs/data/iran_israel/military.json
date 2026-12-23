@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-22T23:06:30+00:00",
+  "updated": "2026-12-23T06:00:12+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
   },
   "kpis": {
-    "events_total": 757,
-    "events_unlocated": 4005,
-    "events_7d": 39,
-    "events_prev_7d": 12,
+    "events_total": 758,
+    "events_unlocated": 4015,
+    "events_7d": 38,
+    "events_prev_7d": 10,
     "hottest_place": "Jerusalem"
   },
   "daily": [
@@ -1519,6 +1519,15 @@
       "date": "2026-12-22",
       "total": 8,
       "strike": 8,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-23",
+      "total": 1,
+      "strike": 1,
       "ground": 0,
       "infrastructure": 0,
       "air_defense": 0,
@@ -8935,6 +8944,16 @@
       "title": "Benjamin Netanyahu doubles down on claims Gadi Eisenkot, Avigdor Liberman canceled Iran strike",
       "source": "The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aOTBfWDVUZmd6SHdFNTZJemh3OHd5aGJ0SkNGYUo4VXQ4Xzd1ZnF4TnhxdzUzemNKSG50MUlBRXc0QWRfSmxNaS1yNlRtX1FybE1zRmVXZUJyanprUVhjNW9McUFRSmI1QkQ0cXlLcktRNGpIT2FycFVvOA?oc=5"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "strike",
+      "place": "Beirut",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss"
     }
   ],
   "top_places": [
@@ -8952,7 +8971,7 @@
     },
     {
       "place": "Beirut",
-      "count": 5
+      "count": 6
     },
     {
       "place": "Baghdad",

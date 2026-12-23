@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-22T23:06:16+00:00",
+  "updated": "2026-12-23T06:00:00+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
   },
   "kpis": {
-    "events_total": 1494,
-    "events_unlocated": 4240,
-    "events_7d": 50,
-    "events_prev_7d": 33,
+    "events_total": 1500,
+    "events_unlocated": 4245,
+    "events_7d": 55,
+    "events_prev_7d": 29,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1785,75 +1785,24 @@
     },
     {
       "date": "2026-12-22",
-      "total": 7,
-      "strike": 2,
+      "total": 9,
+      "strike": 3,
       "ground": 4,
       "infrastructure": 1,
+      "air_defense": 1,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-23",
+      "total": 4,
+      "strike": 4,
+      "ground": 0,
+      "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-25",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "US Again Declines to Join UN Statement Condemning Russia’s Strikes on Ukraine",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wTWlIcGx2NGxYOHJ1TzktMTlYMjNlMUEwWTAxbFB0SWUwbmRQMTQ1bGJ0VXp4TENnODk4OWd0ZzJ3QWpYeGdRY3hHNA?oc=5"
-    },
-    {
-      "date": "2026-08-26",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine War, Day 1,645: Kyiv Renews Strikes on “Russia’s Amazon” Wildberries",
-      "source": "EA WorldView",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNczBKZ0dKU1RMbzdxQ2ZPNThKNmNxNE5EaF9MdDd4NkpXODctaFdsN1lmYkc4VGtoT2tFQjhLQ1pUT1JqRkxNR1FzQU1VdWVPRkhkVElNM0ZMR2RrcnhDbmRMQlZROGJ2dVJEdGFNdHNjTkI1WGxkWDJlWi0xRGdHc0xR?oc=5"
-    },
-    {
-      "date": "2026-08-26",
-      "type": "infrastructure",
-      "place": "Lyman",
-      "lat": 48.9898,
-      "lon": 37.8021,
-      "title": "Ukraine war briefing: Small batch of Patriots arrives as Zelenskyy pleads for more",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/aug/26/ukraine-war-briefing-small-batch-of-patriots-arrives-as-zelenskyy-pleads-for-more"
-    },
-    {
-      "date": "2026-08-26",
-      "type": "infrastructure",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukrainian air attacks kill three in Russia as Kyiv steps up drone campaign",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/8/26/ukrainian-drone-attacks-kill-3-as-fire-destroys-wildberries-warehouse?traffic_source=rss"
-    },
-    {
-      "date": "2026-08-26",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Russia prepares to intensify strikes on Kyiv and other Ukrainian oblasts – Bloomberg",
-      "source": "Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yYS1Rcm5mTGF3SXNra0pIZk01Y2VvQjhqdUI0VUptQ1VqQ1podXQzcElZcEdGbGxkd3VSN0x4Wnc3am1lUGpCZ0s2bng4T0dTT1NoQkpiZnFPb2xCLWFJNVVmaG7SAXBBVV95cUxPVGlTODBmYVpNT0dDcjQ0RDE2SmVnZDRxWGVjZUpPdExUNzlvYktneU4wcHNySEl3M3NISkFsQ1FVQVRLeXlVS1ZzZ3RQYzZ4d05YUFAtdExCYy1iQW9fUkZyX2lPWlQ5aXowQkE5UEt0?oc=5"
-    },
-    {
-      "date": "2026-08-26",
-      "type": "strike",
-      "place": "Luhansk",
-      "lat": 48.574,
-      "lon": 39.3078,
-      "title": "Ukraine airstrike on bus in Russian-occupied Luhansk kills 9",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkZDbTBvUUI5dERhdXdIc1BFR0RmYm1tWXJQSXhwM0FHSFVIaEdndlY5TkV2YVF1eXJQaGxqUWVKSWJJS2pMUVdOZGprdHNtb292UTR4djNfUXhoNHA3YVRnUkk3TVJYeGRUdVNLUnJJa3ZXeVR5RnBHUWdfb0xTdTdRWGxubzhyRk5IREozRDZQQXBVY2tCMNIBmAFBVV95cUxPd2YwRXlGcGRkSVh3am00VXlfblJuOW9rU1ZIZ0VGZU5tMXRBWTJuVzdBcU1OaG84OWdWd0tOT18teVNPSW1reFRDYklNN1ZMZ2dtLUtnNFJVNzZuVXJDZlhyUVBHTVEwV2hveTg3QnlGemdzdXdDM0FrV21pcjYtbXMwQVhidFJiQ1FCQlBBblVPZm1yOUdWNw?oc=5"
-    },
     {
       "date": "2026-08-26",
       "type": "strike",
@@ -10793,24 +10742,84 @@
       "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "air_defense",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkFjd2RrN2RHcS1IRTRvX2tPa3lmZm5sNVZ6dWVHMUt6UGRCWGNBTXJ4ZmpudHdDc1FBRTB6b1dLM1g3bkJwUjBlajJLMUFQWGg1S3hnNkFwUU05em8zYS1fMzd5WlNzeDdqZ2lHclh6a05rWlVnMWE4Qy13ck1ORV9VTkhGV2lRQTFxdmJpdkxjMC0wNXp5NGhsRW02QUlCdnd4b0xWSWtiSFBVNkpMa09hZC1Ec2JzSGNuUllfd0c?oc=5"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZlVWFlUjYtT0pEU29QbnZzNGV2MWVWQnNzN2tNeWdSMUpqNWs0dExlZ20yZ3kza2R0X1MwcERQdHljWVp1d1A3amJ5by1mdVZVMkZ5Wi1IZ2JHSUpnU08yeG50bDZlVGhYVVZZZ2w2VXZ3TGRkUzZHQUFmRHdORXJUWF8xa0txemFiV2JRVm5jbUN1NXFmUzk5QXRBS1JUbGNqOHIySFYyR3ppeE1RX29XcjlMYUdyQ3pVcEwyMG9RMmE5dFdVVDdZc0piTDNCT0JiSG9GTVZSYmI3cFYtZVc2MFJkeFl6cDlz?oc=5"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine-Russia war latest: Kyiv launches attack with first locally-made ballistic missile ahead of Christmas ceasefire",
+      "source": "Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGlNSzduRkh4X3lhTjlSVGVLd1docURNeXBScXF1WnFULXNJcHYxNE9FLTNSRGVmcnctVk9SLVlMN1k0eDZJXzNzVFJPN0FLSjY3TktUaG9TQ3QydmNEUHpnblNOMFJUZHcwaE1xOXlPeVQ0TS0zMXJHR2RqbnlrNg?oc=5"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "strike",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "strike",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 92
+      "count": 89
     },
     {
       "place": "Zaporizhzhia",
-      "count": 28
+      "count": 30
     },
     {
       "place": "Moscow",
-      "count": 19
+      "count": 18
     },
     {
       "place": "Kerch",
-      "count": 16
+      "count": 14
     },
     {
       "place": "Dnipro",
@@ -10825,16 +10834,16 @@
       "count": 3
     },
     {
-      "place": "Lviv",
-      "count": 2
-    },
-    {
       "place": "Chernihiv",
       "count": 2
     },
     {
       "place": "Orikhiv",
       "count": 2
+    },
+    {
+      "place": "Lviv",
+      "count": 1
     }
   ],
   "losses": {

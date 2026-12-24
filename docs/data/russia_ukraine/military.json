@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-23T22:56:11+00:00",
+  "updated": "2026-12-24T06:03:27+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
   "kpis": {
-    "events_total": 1504,
-    "events_unlocated": 4266,
-    "events_7d": 59,
-    "events_prev_7d": 29,
+    "events_total": 1506,
+    "events_unlocated": 4278,
+    "events_7d": 56,
+    "events_prev_7d": 30,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1794,8 +1794,17 @@
     },
     {
       "date": "2026-12-23",
-      "total": 8,
-      "strike": 8,
+      "total": 9,
+      "strike": 9,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-24",
+      "total": 1,
+      "strike": 1,
       "ground": 0,
       "infrastructure": 0,
       "air_defense": 0,
@@ -1803,26 +1812,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-08-27",
-      "type": "infrastructure",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine’s drone attacks have left Russia desperately scrambling for oil imports",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/aug/27/ukraines-drone-attacks-have-left-russia-desperately-scrambling-for-oil-imports"
-    },
-    {
-      "date": "2026-08-27",
-      "type": "infrastructure",
-      "place": "Donetsk",
-      "lat": 48.0159,
-      "lon": 37.8029,
-      "title": "Ukraine war briefing: Reboot of ‘fortress belt’ defences as Zelenskyy visits frontline",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/aug/27/ukraine-war-briefing-reboot-of-fortress-belt-defences-as-zelenskyy-visits-frontline"
-    },
     {
       "date": "2026-08-27",
       "type": "strike",
@@ -10802,6 +10791,26 @@
       "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmpkNmVHUDV1Q0hwZVFaTGRBNXNsU3pFdXItWnNabld4a213UGhoN2twZGhtZEdGeFhieFJPVVpnd1p6ZzRJSVNUXzlSQ1h0SG42cWt5T3hDY2N0TFVjMHpGVmNmQkFDU2lER3VRRU1sOXcwd2JweFpLNzJQNGNHdzlOUkNVUks5QjB1WFM1WnhkWmREWmRiSk1wN2xYZmUzbVdUeG9sTHZEQjVvNDI2WXRtZHlYVmlWOGUwbnVmSQ?oc=5"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect"
     }
   ],
   "top_places": [
@@ -10823,7 +10832,7 @@
     },
     {
       "place": "Dnipro",
-      "count": 5
+      "count": 4
     },
     {
       "place": "Donetsk",

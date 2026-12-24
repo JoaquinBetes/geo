@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-23T22:56:20+00:00",
+  "updated": "2026-12-24T06:03:38+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
   "kpis": {
-    "events_total": 762,
-    "events_unlocated": 4034,
-    "events_7d": 42,
-    "events_prev_7d": 10,
+    "events_total": 764,
+    "events_unlocated": 4041,
+    "events_7d": 40,
+    "events_prev_7d": 14,
     "hottest_place": "Jerusalem"
   },
   "daily": [
@@ -1530,6 +1530,15 @@
       "strike": 4,
       "ground": 0,
       "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-24",
+      "total": 2,
+      "strike": 2,
+      "ground": 0,
+      "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
     }
@@ -8994,16 +9003,36 @@
       "title": "Is Iran’s influence in the Middle East waning?",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Houthi drones launched at Riyadh downed as tankers hit sea mines in Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzRxeTVoU0Y1aFF2aWFQSmZwZjdUaWRhaEhremR4a0x5aDREbDd1UTg3VnV4M2l5RVRyMVNSc19DTkFnN281LVY1NFB5MlNvbUFQRDB4ck1HU05pYmtFc18xYnNuZkhtYVNpZTJHSHNua1lfRkxUSERGSjVBb1o4Znh1bkhyNEZMNnIxQ0ZiQ2plNUgtTjdvQ2EyVjJQenlhSmJPS2hydTE4Q3NEUERYT3F1bm9TczA4ZERiMVNSSQ?oc=5"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "strike",
+      "place": "Sanaa",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
     }
   ],
   "top_places": [
     {
       "place": "Jerusalem",
-      "count": 34
+      "count": 32
     },
     {
       "place": "Strait of Hormuz",
-      "count": 29
+      "count": 30
     },
     {
       "place": "Tehran",
@@ -9018,12 +9047,12 @@
       "count": 4
     },
     {
-      "place": "Doha",
+      "place": "Sanaa",
       "count": 3
     },
     {
-      "place": "Sanaa",
-      "count": 2
+      "place": "Doha",
+      "count": 3
     },
     {
       "place": "Tel Aviv",

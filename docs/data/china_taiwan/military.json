@@ -1,6 +1,6 @@
 {
   "id": "china_taiwan",
-  "updated": "2026-12-25T13:47:03+00:00",
+  "updated": "2026-12-25T22:55:39+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -43,14 +43,14 @@
   },
   "window": {
     "from": "2026-01-30",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
   },
   "kpis": {
-    "events_total": 115,
-    "events_unlocated": 2980,
-    "events_7d": 5,
+    "events_total": 116,
+    "events_unlocated": 2987,
+    "events_7d": 6,
     "events_prev_7d": 6,
-    "hottest_place": "Kinmen"
+    "hottest_place": "Taipei"
   },
   "daily": [
     {
@@ -748,8 +748,8 @@
     },
     {
       "date": "2026-12-25",
-      "total": 1,
-      "strike": 0,
+      "total": 2,
+      "strike": 1,
       "ground": 0,
       "infrastructure": 1,
       "air_defense": 0,
@@ -1856,16 +1856,26 @@
       "title": "Kaohsiung port defends source of excavated soil",
       "source": "Taipei Times",
       "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/25/2003870082"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "strike",
+      "place": "Taipei",
+      "lat": 25.033,
+      "lon": 121.5654,
+      "title": "Taiwan bars China drones from its supply chain",
+      "source": "Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nb1p2WGdERVhaQXplQ1NKVHlsbjB2YUpTempUU0QwNHlPNl92OFhaLWM1b1U1SlVhQWprN29CdlpiM0VFdEV3ZVJRRUhfZEl4TlNfN0J2RmZwNV9yTF92Zjcxa1V5UUt0Q1lOR3BJQTAweTAyX093bw?oc=5"
     }
   ],
   "top_places": [
     {
-      "place": "Kinmen",
+      "place": "Taipei",
       "count": 6
     },
     {
-      "place": "Taipei",
-      "count": 5
+      "place": "Kinmen",
+      "count": 6
     },
     {
       "place": "Keelung",

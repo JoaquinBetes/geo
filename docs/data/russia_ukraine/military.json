@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-24T22:55:09+00:00",
+  "updated": "2026-12-25T05:59:31+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
   },
   "kpis": {
-    "events_total": 1511,
-    "events_unlocated": 4295,
-    "events_7d": 61,
-    "events_prev_7d": 30,
+    "events_total": 1512,
+    "events_unlocated": 4298,
+    "events_7d": 60,
+    "events_prev_7d": 27,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1809,19 +1809,18 @@
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
+    },
+    {
+      "date": "2026-12-25",
+      "total": 1,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-28",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine war briefing: Missiles shot down during long Russian attack wave",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/aug/28/ukraine-war-briefing-missiles-shot-down-during-long-russian-attack-wave"
-    },
     {
       "date": "2026-08-28",
       "type": "strike",
@@ -10811,20 +10810,30 @@
       "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "strike",
+      "place": "Zaporizhzhia",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "title": "Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 93
+      "count": 89
     },
     {
       "place": "Zaporizhzhia",
-      "count": 32
+      "count": 33
     },
     {
       "place": "Moscow",
-      "count": 20
+      "count": 19
     },
     {
       "place": "Kerch",

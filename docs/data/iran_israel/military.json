@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-26T21:49:56+00:00",
+  "updated": "2026-12-27T05:45:23+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
   },
   "kpis": {
-    "events_total": 771,
-    "events_unlocated": 4096,
+    "events_total": 775,
+    "events_unlocated": 4102,
     "events_7d": 42,
-    "events_prev_7d": 19,
+    "events_prev_7d": 22,
     "hottest_place": "Strait of Hormuz"
   },
   "daily": [
@@ -1559,29 +1559,18 @@
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
+    },
+    {
+      "date": "2026-12-27",
+      "total": 4,
+      "strike": 3,
+      "ground": 1,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-06-29",
-      "type": "strike",
-      "place": "Doha",
-      "lat": 25.2854,
-      "lon": 51.531,
-      "title": "Trump claims Iran has agreed to hold peace talks in Doha after recent clashes",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/jun/29/trump-iran-peace-talks-doha"
-    },
-    {
-      "date": "2026-06-29",
-      "type": "strike",
-      "place": "Strait of Hormuz",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "title": "Escalating US-Iran strikes threaten interim peace agreement",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/jun/28/escalating-us-iran-strikes-threaten-interim-peace-agreement"
-    },
     {
       "date": "2026-07-03",
       "type": "strike",
@@ -9061,6 +9050,46 @@
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "strike",
+      "place": "Beirut",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnpHRzNEZ0xJY0hObzlxM1dvb3pOQnBLeFJPN0VBdG1HSWFqTWotNW9yV0NLejJybE45amhYN0hpN3FyWFZVbmsycUJIbndaMGV5RW53dS1LYU05c0pXaGxyeFJNZDc0dm40MDBWUGhZWUN2TDBlcm56bHR3TG1vT1JGOEdWS0tyNjlvZmM2cHNuTFlicHJvcHgwdmN3OGs3ZENINnY2OEFPVnRlemo1Nk5LcHhSRGE0eVU0Mjl1dzVYZ9IBxwFBVV95cUxNUS04aW5SM0NpajFqTVJBX2gyZk43MDFma2JNUWk1Zkc2Z2xCWHNMYzlncGZxWkEyaVlQLW9KZHJRZGlFemxqMzBLRUZIWk41aVk0UVh4YjRaNDRVZm1TWnVxYVN3UzNPLWs5WHJ5eGFCRXJQUzN1WnpKenBOcEY2Yi1wVTdIOWo2QVRWUnFYTHI0ZDY5TU5fV1Vsa1RvclBBNHgyY1gyUDlPUnZvOVF3MTJva0hFZjVfUUFtczNxa21TTm9LbW9n?oc=5"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "strike",
+      "place": "Beirut",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "ground",
+      "place": "Tel Aviv",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "strike",
+      "place": "Beirut",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
     }
   ],
   "top_places": [
@@ -9070,7 +9099,7 @@
     },
     {
       "place": "Jerusalem",
-      "count": 30
+      "count": 29
     },
     {
       "place": "Tehran",
@@ -9078,11 +9107,7 @@
     },
     {
       "place": "Beirut",
-      "count": 8
-    },
-    {
-      "place": "Sanaa",
-      "count": 3
+      "count": 11
     },
     {
       "place": "Doha",
@@ -9097,7 +9122,15 @@
       "count": 3
     },
     {
+      "place": "Sanaa",
+      "count": 2
+    },
+    {
       "place": "Tabriz",
+      "count": 1
+    },
+    {
+      "place": "Tel Aviv",
       "count": 1
     }
   ],

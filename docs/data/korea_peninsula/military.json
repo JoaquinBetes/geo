@@ -1,6 +1,6 @@
 {
   "id": "korea_peninsula",
-  "updated": "2026-12-27T22:16:43+00:00",
+  "updated": "2026-12-28T06:33:16+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -43,13 +43,13 @@
   },
   "window": {
     "from": "2026-01-12",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
   },
   "kpis": {
-    "events_total": 343,
-    "events_unlocated": 4386,
-    "events_7d": 3,
-    "events_prev_7d": 7,
+    "events_total": 344,
+    "events_unlocated": 4391,
+    "events_7d": 4,
+    "events_prev_7d": 6,
     "hottest_place": "Seoul"
   },
   "daily": [
@@ -829,6 +829,15 @@
     },
     {
       "date": "2026-12-23",
+      "total": 1,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-27",
       "total": 1,
       "strike": 1,
       "ground": 0,
@@ -4217,20 +4226,26 @@
       "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "strike",
+      "place": "Pyongyang",
+      "lat": 39.0392,
+      "lon": 125.7625,
+      "title": "From ballistic missiles to heart surgeries: six North Korean doctors finish Russian training as Moscow's wartime alliance with Pyongyang deepens",
+      "source": "Euromaidan Press",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPU3Y1YnE5TTZpNVM2OUZ5Tm82bW50LUhQZUMweHc0MXQ1VTByTXBxUGRqcnFfZFFUZHdVbnp4NUpEUjRIblZ0SXNLc1BrdUpfc2ZVNXgyRlV3VW1wUzdVc2VjaExHR1ktbjA1TzhnMFJWY3VMNFpSNjd1SVFKZmppeXAtcFFIZVAzOG9YMWZIQzMya0lraTF0UW9xR2hCb05YNDRKendxcW5xV1pxM3JoUERYYmlKWUtfS2RGdEtBS0ktZjVCbnc5aWY2aFRCZXlFbGhKM1J4X2FNWTNBbWFkMGJXQmZ3VnU5TzlXMnNBSmZnSnBoRWZxMDlFaFdvVEdXckVnSHlDWG9xOGM4NWNR?oc=5"
     }
   ],
   "top_places": [
     {
       "place": "Seoul",
-      "count": 19
+      "count": 18
     },
     {
       "place": "Pyongyang",
-      "count": 4
-    },
-    {
-      "place": "DMZ",
-      "count": 1
+      "count": 5
     },
     {
       "place": "Sinuiju",

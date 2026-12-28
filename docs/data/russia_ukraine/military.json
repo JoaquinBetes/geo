@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-27T22:16:07+00:00",
+  "updated": "2026-12-28T06:32:31+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
   },
   "kpis": {
-    "events_total": 1531,
-    "events_unlocated": 4347,
-    "events_7d": 67,
-    "events_prev_7d": 26,
+    "events_total": 1532,
+    "events_unlocated": 4356,
+    "events_7d": 57,
+    "events_prev_7d": 35,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1836,19 +1836,18 @@
       "infrastructure": 1,
       "air_defense": 0,
       "anomaly": false
+    },
+    {
+      "date": "2026-12-28",
+      "total": 1,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-29",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Russian strike on warehouse near Kyiv kills 37 in one of the war's deadliest attacks this year",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbk9BNlh1MmJHZ28tOXQwaTZWWk5wbFFsTFpVT3lQaU1vSHd6RTJEVlFvd2NqeE8tWXVvV0VScFJvejMwanBPcHJnNV9tMWw2MlhZNnRZbnVoSlBDTlpnNHJHdTZBeGRpakR5Rmp0TU9sQllqTUh3WEVXWXhTR24tZTBxTFRYeS1ZVkJYZlBPSlRXVXpqekk5U3hHRjFCUUo2RTU2c1Y1Y3dxWV92bndKaVh5VEVWTXRvZkprZGxQLVNUNV94X0sySnM2b0tJTEU?oc=5"
-    },
     {
       "date": "2026-08-30",
       "type": "infrastructure",
@@ -10838,12 +10837,22 @@
       "title": "Ukraine-Russia war latest: Zelensky says Putin used North Korean missiles to hit Kyiv and warns of ‘massive’ attacks",
       "source": "The Independent",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQzBPMVhiQ2NYN0ZQTmtSWnhtMnRrVDVWTUhwX29RcElxSWhnT1hKOWJtYWcxaC10UnlsWktUWXBrdDVNVVFXblZ5YTBOUlBlSkp3QlZZY1hrVWZUdG1KNGFmb1dwZEtuWlhVVmFYdDRoaF9lQVJIX0N5cVpob1h1emd6eS1md0E0dXlwS29oSDFZZDR5c0lMbC1VeU9hZHFqa0Vmc3FCeG5iZUNMTjNjMGUzV0o3Q0VUVXZOaC1JNUZwT1M0V1gxSWpNd3BIVVFFelloWDczN0I2czlWMHB2Zg?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "strike",
+      "place": "Bryansk",
+      "lat": 53.2521,
+      "lon": 34.3717,
+      "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 98
+      "count": 95
     },
     {
       "place": "Zaporizhzhia",

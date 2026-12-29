@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-28T22:28:12+00:00",
+  "updated": "2026-12-29T07:06:44+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
   },
   "kpis": {
-    "events_total": 1537,
-    "events_unlocated": 4378,
-    "events_7d": 62,
-    "events_prev_7d": 35,
+    "events_total": 1540,
+    "events_unlocated": 4396,
+    "events_7d": 53,
+    "events_prev_7d": 43,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1839,45 +1839,24 @@
     },
     {
       "date": "2026-12-28",
-      "total": 6,
-      "strike": 6,
+      "total": 8,
+      "strike": 8,
       "ground": 0,
       "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-29",
+      "total": 1,
+      "strike": 0,
+      "ground": 0,
+      "infrastructure": 1,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-30",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Nearly 2,000 drones fired at Ukraine in one week as Russia draws out attacks",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmh6MDNNWWZFMFptcjRNdkFTNnhxZWdTT19aY29sM2RVc0xhdWFGamJoNUdzNFY0bGozRzZZbm9EdjFId0MtYldud2xPVzA4NG1iRnFyMUNlMkFjRFdjTXRiV0VqVUV3bHU0dE5HRUtZMGIxakZwcUV4ZU1KNTJjWGliTlZ2dVpobGZaMXREQnpjdmd0dkhiMnEwOERBUFgyY2hIa3FvLTFMblNI?oc=5"
-    },
-    {
-      "date": "2026-08-30",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Ukraine war latest: Nearly 2,000 drones fired at Ukraine in one week as Russia draws out attacks",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGxlNUo4c1o1VkJTNjl6NVQwTTZuMDJ6cnNYblJZQ2pOOGtXMXpRZjc2UzJySXN0VEFPbzBORTFGajNhVG05dmhvUk5zRGYtcm4tZFVXTkZuclB3N1dUeXBxYmtOanpLaXZIbUd3U1JNZ244WmZiWUxmYVU4bWxCSDNwS1FNR05sNDFCaGowLXhNMWdjeUctVnBlbkF3Z0kwVV9yOW9nLVh5WFRaeHRrZktYYjAxN29hNmVKRGhZNjBLQQ?oc=5"
-    },
-    {
-      "date": "2026-08-31",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Russo-Ukrainian war, day 1649: Russia keeps Kyiv under fire for a fourth day as Ukraine tests new interceptors and strikes back at Russian oil",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84WERITnVjSHpOelBSb3E3b3h2QnlQaThsV05hQWV0dWdJcVNiTDlGVURzR0o1ZmtUSkZBNmt3YTBHUWM1QWNwRTRrZGtTNFVuVWpfdzFqN3RyUXduRnBvM3NtSTNXblhQRDFNeGl2UzJWU0ZtQ3U4?oc=5"
-    },
     {
       "date": "2026-08-31",
       "type": "infrastructure",
@@ -10847,16 +10826,46 @@
       "title": "Russia preparing massive strike on Ukraine within 48 hours, Kyiv says",
       "source": "POLITICO.eu",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUV4Y2ZpTmRuUGFXR0VYMUVJNk9lbm1NWFVQWFhycGZWTGJndnRTYnJqdi1XZjd6WDRPeTk5VE1JVVJmQU9WRE5KbFRUVmh6QWJxakdrT2NPXzZOTFFfQno0eW9qMWlhY2VpXzZrNldKTVdISVE2UlA2eE9CMW9wT3F1WGJSeG8?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine-Russia war latest: Kyiv strikes missile factory inside Russia amid warning of ‘another massive attack’",
+      "source": "Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HVWIyZDk0bmFRdzhkd0NuajAwS25TS0g3LVoyWWV2M19xYzZ4MUZLaTVxZ2liVDBpZlc0TUdiWVNpV1YtdnRkWjRZM0l2bnRoUjdJZW9IQjBjaHQ0eGFzM3Rzb3d1bHQ2dDAyb3F1MFR2ZmRFVmtUVFRqZw?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine-Russia war latest: Kyiv strikes missile factory inside Russia amid warning of ‘another massive attack’",
+      "source": "Yahoo News Australia",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMWG1ialA0MHFrWHhOYnFGSEhaV2RlUjQ0b2U0U0w3enJqTi1hUnNFTVR6dktCMGE2TEk2cTZrYVRqbUtFVXN2VmhaRUtXOEhqNXhjekhZS0lic01MTkZLcll4YmxnUjJUTEx4ZW1xNUI1TXAzTUFRUGJQYw?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "infrastructure",
+      "place": "Donetsk",
+      "lat": 48.0159,
+      "lon": 37.8029,
+      "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 100
+      "count": 102
     },
     {
       "place": "Zaporizhzhia",
-      "count": 32
+      "count": 31
     },
     {
       "place": "Moscow",
@@ -10867,12 +10876,12 @@
       "count": 14
     },
     {
-      "place": "Dnipro",
+      "place": "Donetsk",
       "count": 4
     },
     {
-      "place": "Donetsk",
-      "count": 3
+      "place": "Dnipro",
+      "count": 4
     },
     {
       "place": "Kharkiv",

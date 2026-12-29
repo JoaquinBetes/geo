@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-28T22:28:23+00:00",
+  "updated": "2026-12-29T07:07:00+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
   },
   "kpis": {
-    "events_total": 784,
-    "events_unlocated": 4134,
-    "events_7d": 40,
-    "events_prev_7d": 30,
+    "events_total": 786,
+    "events_unlocated": 4149,
+    "events_7d": 37,
+    "events_prev_7d": 31,
     "hottest_place": "Strait of Hormuz"
   },
   "daily": [
@@ -1562,8 +1562,8 @@
     },
     {
       "date": "2026-12-27",
-      "total": 7,
-      "strike": 6,
+      "total": 8,
+      "strike": 7,
       "ground": 1,
       "infrastructure": 0,
       "air_defense": 0,
@@ -1574,6 +1574,15 @@
       "total": 5,
       "strike": 4,
       "ground": 1,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-29",
+      "total": 1,
+      "strike": 1,
+      "ground": 0,
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
@@ -9141,6 +9150,16 @@
       "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "2026-12-27",
+      "type": "strike",
+      "place": "Beirut",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "title": "Israel military denies strikes that caused large fire near Beirut",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5"
+    },
+    {
       "date": "2026-12-28",
       "type": "strike",
       "place": "Strait of Hormuz",
@@ -9189,24 +9208,34 @@
       "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
     }
   ],
   "top_places": [
     {
       "place": "Strait of Hormuz",
-      "count": 33
+      "count": 34
     },
     {
       "place": "Tehran",
-      "count": 28
+      "count": 27
     },
     {
       "place": "Jerusalem",
-      "count": 28
+      "count": 27
     },
     {
       "place": "Beirut",
-      "count": 17
+      "count": 18
     },
     {
       "place": "Doha",

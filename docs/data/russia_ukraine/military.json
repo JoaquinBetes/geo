@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-29T19:57:46+00:00",
+  "updated": "2026-12-30T06:26:14+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
   },
   "kpis": {
-    "events_total": 1546,
-    "events_unlocated": 4420,
-    "events_7d": 59,
-    "events_prev_7d": 43,
+    "events_total": 1551,
+    "events_unlocated": 4433,
+    "events_7d": 55,
+    "events_prev_7d": 51,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1848,65 +1848,24 @@
     },
     {
       "date": "2026-12-29",
-      "total": 6,
-      "strike": 5,
+      "total": 9,
+      "strike": 8,
       "ground": 0,
       "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-30",
+      "total": 2,
+      "strike": 2,
+      "ground": 0,
+      "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-08-31",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Russia's jet-powered drones bring empty Kyiv supermarket shelves and rattle Ukrainians",
-      "source": "The Tribune-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUWk3a19xbEV4U1VGdzRhVGdRZHhzRG5wdzR4Y1M0bXNOYnZsRldGVEo1eFV6dlRRaUFvTzNJczNHcHNESG51QXFkcXMxM3U5V240MmFVS2VwZHBuSVFDckQ0NElXMnlvcERxNGh0RExtOTFXS3JuUmhaWjdQRGFpSGFQNEZXTU9iSGFOTVlocFhzODdSWm11UGRuTmFVRi1RSldsTU82WnJudW44ZkxVZk4wb0pMVWZjeXdYM1g3Ym55QXVHeXV5ZVBaajFnLUs4ck1KbnpJbTFoVGhGT2NOR2VTTFpBamFtQWVMem05ZDRCYXo4YlJnYTlMZm56d1RNV1B5cm15OA?oc=5"
-    },
-    {
-      "date": "2026-08-31",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Russia's jet-powered drones bring empty Kyiv supermarket shelves and rattle Ukrainians",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/08/31/g-s1-141181/russia-ukraine-war"
-    },
-    {
-      "date": "2026-08-31",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Russia's jet-powered drones bring empty Kyiv supermarket shelves and rattle Ukrainians",
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzY2NYVHBKWDh4ZmpUSEltX3FCcXVESzBMUzd2ZjJQakZvOUtza3ZBUVQ0Zk1INWNBY3hqblBVeEZDZTFrWjJCOWZnb1ViT05TeU1vUk00MXg0U3h4cjdNSGV1dE41Um9SOXRUazJB?oc=5"
-    },
-    {
-      "date": "2026-08-31",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Kyiv suffers hours of daytime air raids as Russia deploys new jet-powered drones",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/aug/31/russia-fires-jet-powered-drones-ukraine"
-    },
-    {
-      "date": "2026-09-01",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Kyiv suffers hours of daytime air raids as Russia deploys new jet-powered drones",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQazZ5ZDRYS3IxMVd4SWE3dU9fdHJ0RG43ZFZiRXlBQ3c4djhHa2psVzdydHRnVUUxRVhDZy1COWItNzREekV6eDVhb3haMEtfUzBEWW5WVlBTRFcySi1HTWMzbkJJdFkwNWJDaEdDMWNac083bm02TGdXRmJzRWVFZzJUZWdidFQyNDRYdEF3?oc=5"
-    },
     {
       "date": "2026-09-01",
       "type": "strike",
@@ -10856,12 +10815,62 @@
       "title": "Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us | Valerii Zaluzhnyi",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/29/ukraine-modern-warfare-drones-technology-military-transform"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Russia, Ukraine set to swap 700 prisoners of war as ﻿Kyiv braces for major missile strike",
+      "source": "WISN",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEVKckd1QXRiY2hQX0tHemVKdlFhZEktdk5zUDVWd3F5NlFSaTZ6NmoxMlVmVGhVWlVmcndrTGZQNmdmRWt2bE5CVnRDV0ZkdFc1UFdHUVhjbmlPNVR3dUlic2hVRW8zVzl6QXVaQnp6ekp6OXZ5MUdCVEZ1S1VuUk1rYm41RkZ4ajZXeVh1U2c?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTNOYmo5YnY3NXlDMVgyanJTMFFOTkxpMkM2TmpDWEo3bWNVR1Vtc1RsRzB2SEZGcWJ1VmNaT1I4cVNUZWFLZ0d0Si1DSE1uMVVoRkIyMGdaM2hqN0NRa2lScTFVOUlLcXk5SUV0eXdGeERId09ZdFpBUkM2S1F0VUNfcTc3dW03VHlISzd6WUQxTmVndlUwS1RLV045UUXSAaQBQVVfeXFMUGRwRzl0YzM0X1BCZnJNQVNxTURnYWtzMGFhOFlZODlmV3UxeEpyeDRheS1KZlpHbnpWdEpHLVRyaFM0dUxuZnFhakhPeUdra0tocjBoNktDX3Noa3lLNEh3U0JzQ0xkUS1ZNTFsc00tYThZc19WbmZ3VUxhWGlDYWxmT1JhQVhwLU1iaWl3RU1TTTJ5WnNKREdnMnQ2cDVzaURJM3k?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "strike",
+      "place": "Moscow",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 107
+      "count": 106
     },
     {
       "place": "Zaporizhzhia",
@@ -10869,7 +10878,7 @@
     },
     {
       "place": "Moscow",
-      "count": 19
+      "count": 15
     },
     {
       "place": "Kerch",
@@ -10888,15 +10897,15 @@
       "count": 3
     },
     {
-      "place": "Chernihiv",
-      "count": 2
-    },
-    {
       "place": "Orikhiv",
       "count": 2
     },
     {
       "place": "Sumy",
+      "count": 2
+    },
+    {
+      "place": "Kherson",
       "count": 2
     }
   ],

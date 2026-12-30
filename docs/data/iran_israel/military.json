@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-30T06:26:25+00:00",
+  "updated": "2026-12-30T19:32:01+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -41,9 +41,9 @@
     "to": "2026-12-30"
   },
   "kpis": {
-    "events_total": 787,
-    "events_unlocated": 4196,
-    "events_7d": 30,
+    "events_total": 790,
+    "events_unlocated": 4216,
+    "events_7d": 33,
     "events_prev_7d": 37,
     "hottest_place": "Strait of Hormuz"
   },
@@ -1583,6 +1583,15 @@
       "total": 2,
       "strike": 2,
       "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2026-12-30",
+      "total": 3,
+      "strike": 2,
+      "ground": 1,
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
@@ -9228,6 +9237,36 @@
       "title": "Israeli intelligence told Trump that Cuba received drones from Iran which could be used against US",
       "source": "The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wdUVvVU5HZGZVSTVQQVVfaGE5U25ZSnVJaDVyaC0ydTFubnI5eW12MjVlMzhwX0RYNmpwc25INThsaVphbkZoVHIwMDc3azNJLTQtVkdfMTdHbWNR?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Inside Israel's strikes on two covert military cyber sites in Tehran",
+      "source": "Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdDM3ZklVeXE0NmU4U3hJOUl5dkNuNm1qZkkyRDRZRUZHcl91VkhvMnhtWWduY3ZZTnRVZ1owZk9zR0xZbFBOWnhkS1FWd3p0RWc?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Iran claims Israel behind truck blast that killed scientist west of Tehran",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BaDI0bG5rRFliNkpZanI1Ynd2Y0lIM0FrbUVydWU4Vno5cUROWVhIakNfZ3p2NUUtMTJVMm93Tkl0NkhaYWxJOTliY3VBcnNIUFdvUlF5a3piLTJ1M3hRY0pHTFZjc2VjTXc?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "ground",
+      "place": "Baghdad",
+      "lat": 33.3152,
+      "lon": 44.3661,
+      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss"
     }
   ],
   "top_places": [
@@ -9236,16 +9275,20 @@
       "count": 34
     },
     {
+      "place": "Tehran",
+      "count": 28
+    },
+    {
       "place": "Jerusalem",
       "count": 27
     },
     {
-      "place": "Tehran",
-      "count": 26
-    },
-    {
       "place": "Beirut",
       "count": 18
+    },
+    {
+      "place": "Baghdad",
+      "count": 4
     },
     {
       "place": "Doha",
@@ -9253,10 +9296,6 @@
     },
     {
       "place": "Damascus",
-      "count": 3
-    },
-    {
-      "place": "Baghdad",
       "count": 3
     },
     {

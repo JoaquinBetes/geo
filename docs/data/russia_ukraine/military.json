@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-30T19:31:50+00:00",
+  "updated": "2026-12-31T06:21:04+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
   "kpis": {
-    "events_total": 1556,
-    "events_unlocated": 4451,
-    "events_7d": 60,
-    "events_prev_7d": 51,
+    "events_total": 1557,
+    "events_unlocated": 4464,
+    "events_7d": 51,
+    "events_prev_7d": 56,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1863,19 +1863,18 @@
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
+    },
+    {
+      "date": "2026-12-31",
+      "total": 1,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-09-01",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Russian drone and missile barrage kills at least 12 in Ukraine’s Kyiv",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUE5yQXVWc1hkanhMaXA1LWZ2Qm9aVXFNd3RaRm53ZFZpZlpaSkI4ZzU2b0I5UkpBZXk4aDE3dV9EcFJwczZoRUNXRGpwaFNoS2tZOU1saTFneDBDNTEyVkxnV2NXN3RxeHpyaGVLUzZSb2FRNGFQeDJEUzNFNm5QSGtPdE92amJJaGY4NDhPeDFtRVJCYmU3aHU3OEZsZFdyU3pCQmF5T1pvT0NM0gGyAUFVX3lxTE5sLVpQYnJjRVBoalBrNzFpZWVsMzY5bkEwMmw2RHNheTh1b1llNEZOVnJJOXhYZ2NpM3hYWHRSc1FKeHEzODBZUHZLX2hJN1ctZEZXMmZMUUF1RVE1UFpxNkFoNG9kaDFuWGNqeUxxaFByNWRoMkRKREdOaHBCcFJfVHBOYUpabXhkUjJ2SkNsVmd0dDd5elJpUWw3dFZRQVRzM0k1SWEzeEliMGZLRnNGTHc?oc=5"
-    },
     {
       "date": "2026-09-01",
       "type": "strike",
@@ -10865,16 +10864,26 @@
       "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "strike",
+      "place": "Kryvyi Rih",
+      "lat": 47.9105,
+      "lon": 33.3918,
+      "title": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 109
+      "count": 108
     },
     {
       "place": "Zaporizhzhia",
-      "count": 31
+      "count": 28
     },
     {
       "place": "Moscow",
@@ -10882,7 +10891,7 @@
     },
     {
       "place": "Kerch",
-      "count": 14
+      "count": 13
     },
     {
       "place": "Donetsk",
@@ -10897,15 +10906,15 @@
       "count": 3
     },
     {
+      "place": "Kryvyi Rih",
+      "count": 2
+    },
+    {
       "place": "Orikhiv",
       "count": 2
     },
     {
       "place": "Sumy",
-      "count": 2
-    },
-    {
-      "place": "Kherson",
       "count": 2
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-30T19:32:01+00:00",
+  "updated": "2026-12-31T06:21:19+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
   "kpis": {
-    "events_total": 790,
-    "events_unlocated": 4216,
-    "events_7d": 33,
-    "events_prev_7d": 37,
+    "events_total": 792,
+    "events_unlocated": 4231,
+    "events_7d": 29,
+    "events_prev_7d": 39,
     "hottest_place": "Strait of Hormuz"
   },
   "daily": [
@@ -1595,19 +1595,18 @@
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
+    },
+    {
+      "date": "2026-12-31",
+      "total": 2,
+      "strike": 2,
+      "ground": 0,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-07-03",
-      "type": "strike",
-      "place": "Tehran",
-      "lat": 35.6892,
-      "lon": 51.389,
-      "title": "Iran begins six-day funeral for Ali Khamenei - video",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/video/2026/jul/03/iran-funeral-ali-khamenei-video"
-    },
     {
       "date": "2026-07-04",
       "type": "strike",
@@ -9267,6 +9266,26 @@
       "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2RwTTZrelFjeWxyRnl0TlM3T2JFZG9ub0xyRkhXbENYcW82OUFHdnczYjR6UFY0dXNOSVdXRVYtWXZwWTI3Z3l6ejlNTVc5V3lrNk5xeTlnT1JtVmxKb0Y1SmdPMGt4ZWlCVmR6Nng5VnpnV2xWcWVCTHNUSTJSd3R6dDVxclFieklmb3VmbkthQ1hPOW44NGY3Qi1qTkJVTlUwRjNvdWR1OGY4ZlM3bm0yaDBTa3EtTnd5TzRxeGhOY03SAcgBQVVfeXFMUElkeEg5RzN4aENxQnhMLWRPVS1uY00zODFweFkwcDhNY2lLYTN1ZWVVVmlpYndITEJEX0lyNW5QZ09HMThxZFpFbzMzM2RyMWpveThWYS05ajBuWDI5aVZvQ0FZVTJpV2FtVHJtcHdJdTdRNEZzcVBrTWl2c3czR09sZ3hiYzFKZGp0dVhlWUdhSTMwd2Z0MnJjNXR5eml5bEhFZncwNkpSUlRYVFNVczdSRzVFMjRCQm96d3ZKYi1xeE55TjZrN2o?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
     }
   ],
   "top_places": [
@@ -9280,7 +9299,7 @@
     },
     {
       "place": "Jerusalem",
-      "count": 27
+      "count": 25
     },
     {
       "place": "Beirut",

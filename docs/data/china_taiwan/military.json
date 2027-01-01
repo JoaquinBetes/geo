@@ -1,6 +1,6 @@
 {
   "id": "china_taiwan",
-  "updated": "2027-01-01T06:54:55+00:00",
+  "updated": "2027-01-01T19:52:36+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -43,12 +43,12 @@
   },
   "window": {
     "from": "2026-01-30",
-    "to": "2027-01-01"
+    "to": "2027-01-02"
   },
   "kpis": {
-    "events_total": 116,
-    "events_unlocated": 3163,
-    "events_7d": 2,
+    "events_total": 117,
+    "events_unlocated": 3170,
+    "events_7d": 3,
     "events_prev_7d": 4,
     "hottest_place": "Taipei"
   },
@@ -752,6 +752,15 @@
       "strike": 1,
       "ground": 0,
       "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2027-01-01",
+      "total": 1,
+      "strike": 1,
+      "ground": 0,
+      "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
     }
@@ -1866,6 +1875,16 @@
       "title": "Taiwan bars China drones from its supply chain",
       "source": "Taipei Times",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nb1p2WGdERVhaQXplQ1NKVHlsbjB2YUpTempUU0QwNHlPNl92OFhaLWM1b1U1SlVhQWprN29CdlpiM0VFdEV3ZVJRRUhfZEl4TlNfN0J2RmZwNV9yTF92Zjcxa1V5UUt0Q1lOR3BJQTAweTAyX093bw?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Beijing",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "title": "Cuba relying on China to develop drones, US intel assessment claims",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
     }
   ],
   "top_places": [
@@ -1887,6 +1906,10 @@
     },
     {
       "place": "Kaohsiung",
+      "count": 1
+    },
+    {
+      "place": "Beijing",
       "count": 1
     }
   ],

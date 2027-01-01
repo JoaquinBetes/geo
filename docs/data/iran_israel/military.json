@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2026-12-31T19:50:59+00:00",
+  "updated": "2027-01-01T06:54:46+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2026-12-31"
+    "to": "2027-01-01"
   },
   "kpis": {
-    "events_total": 798,
-    "events_unlocated": 4252,
-    "events_7d": 35,
-    "events_prev_7d": 39,
+    "events_total": 802,
+    "events_unlocated": 4268,
+    "events_7d": 33,
+    "events_prev_7d": 42,
     "hottest_place": "Strait of Hormuz"
   },
   "daily": [
@@ -1598,45 +1598,24 @@
     },
     {
       "date": "2026-12-31",
-      "total": 8,
-      "strike": 7,
+      "total": 9,
+      "strike": 8,
       "ground": 1,
+      "infrastructure": 0,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2027-01-01",
+      "total": 3,
+      "strike": 3,
+      "ground": 0,
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-07-04",
-      "type": "strike",
-      "place": "Tehran",
-      "lat": 35.6892,
-      "lon": 51.389,
-      "title": "Mourners gather in Tehran for funeral of former Iranian supreme leader, Ali Khamenei – video",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/video/2026/jul/04/mourners-gather-tehran-funeral-former-iranian-supreme-leader-ali-khamenei-video"
-    },
-    {
-      "date": "2026-07-04",
-      "type": "strike",
-      "place": "Tehran",
-      "lat": 35.6892,
-      "lon": 51.389,
-      "title": "Crowds gather as six-day funeral for former Iranian supreme leader begins",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/jul/04/crowds-gather-six-day-funeral-former-iranian-supreme-leader-ali-khamenei"
-    },
-    {
-      "date": "2026-07-04",
-      "type": "strike",
-      "place": "Tehran",
-      "lat": 35.6892,
-      "lon": 51.389,
-      "title": "Dayslong funeral for slain Supreme Leader Ayatollah Ali Khamenei begins in Tehran",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/07/04/nx-s1-5882083/iran-funeral-ayatollah-ali-khamenei"
-    },
     {
       "date": "2026-07-06",
       "type": "ground",
@@ -9346,6 +9325,46 @@
       "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Trump Says 'Nothing Imminent' on Iran Strikes, but Tehran Is 'Misbehaving'",
+      "source": "Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Israel sees closing window for US strikes on Iran, fears Tehran could strike first",
+      "source": "Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mT19vOWFkUE9tTjJxRDhNMEJnWm9fSEpiQlZFQWpfWUMzT3M1ZWRzdWtwd2U4RE0zYzBGTGVkdzBXTy1kUzZRN3A4QlI4Z0R4T1VSQ3Zn?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
     }
   ],
   "top_places": [
@@ -9359,7 +9378,7 @@
     },
     {
       "place": "Jerusalem",
-      "count": 28
+      "count": 27
     },
     {
       "place": "Beirut",

@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2026-12-31T19:50:48+00:00",
+  "updated": "2027-01-01T06:54:34+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2026-12-31"
+    "to": "2027-01-01"
   },
   "kpis": {
-    "events_total": 1560,
-    "events_unlocated": 4479,
-    "events_7d": 54,
-    "events_prev_7d": 56,
+    "events_total": 1562,
+    "events_unlocated": 4494,
+    "events_7d": 51,
+    "events_prev_7d": 59,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1872,29 +1872,18 @@
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
+    },
+    {
+      "date": "2027-01-01",
+      "total": 2,
+      "strike": 0,
+      "ground": 1,
+      "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-09-01",
-      "type": "infrastructure",
-      "place": "Moscow",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "title": "Russia targets Ukraine’s rail network as war enters deadly new phase",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/sep/01/russia-targets-ukraines-rail-network-as-war-enters-deadly-new-phase"
-    },
-    {
-      "date": "2026-09-01",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Russo-Ukrainian war, day 1651: Russia's sixth day of attacks on Kyiv ends with massive ballistic missile strike on eve of school year",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ydWFkUlhZLV9na2F1eUdwSEJGOS1ZRDA3NzdtZjhmVV9uZ2otVWhTSk5HYndtWHU2NVNtUEppZzVQdzlSaHp0aXFMcXd0TUFZR0xsSS1MSVpJQy1qa09LRnczSFRxQkQ5MnZWR0U2QmlHUkRZemFr?oc=5"
-    },
     {
       "date": "2026-09-01",
       "type": "strike",
@@ -10874,12 +10863,32 @@
       "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "ground",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Ukraine-Russia war latest: Putin made ‘almost no progress’ on frontline in 2026 as Kyiv touts biggest territorial gain",
+      "source": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU9XNEtrLUdSSEtEN3loZjh2NWxTRVE1OG41cFN3bDlpTUMzbDhIQnVxcGZXZ2syWjdjdlh3MXM1U2lNeDk0NWlRa0lFZTRvSjNra1UzV2dpbU45TkVnTm1qVlhtdjBWMmhLcTg0V0w1cW1ISEdwaEJuaFQtNjNLckx1R2ZwYkVCenFXN0NxOFo0NWtqbTVjcXhzdV9UVEZydjVyRVZwXzQyZDdlMTZ2VVZXWlZ5aDBaaDlmNzZRR3pNTkI2?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "infrastructure",
+      "place": "Kharkiv",
+      "lat": 49.9935,
+      "lon": 36.2304,
+      "title": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 109
+      "count": 104
     },
     {
       "place": "Zaporizhzhia",
@@ -10887,22 +10896,22 @@
     },
     {
       "place": "Moscow",
-      "count": 18
+      "count": 17
     },
     {
       "place": "Kerch",
       "count": 13
     },
     {
-      "place": "Donetsk",
+      "place": "Kharkiv",
       "count": 5
     },
     {
-      "place": "Kharkiv",
+      "place": "Dnipro",
       "count": 4
     },
     {
-      "place": "Dnipro",
+      "place": "Donetsk",
       "count": 4
     },
     {

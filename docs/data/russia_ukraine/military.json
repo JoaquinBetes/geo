@@ -1,6 +1,6 @@
 {
   "id": "russia_ukraine",
-  "updated": "2027-01-01T19:52:10+00:00",
+  "updated": "2027-01-02T06:14:09+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -45,13 +45,13 @@
   },
   "window": {
     "from": "2022-03-14",
-    "to": "2027-01-01"
+    "to": "2027-01-02"
   },
   "kpis": {
-    "events_total": 1563,
-    "events_unlocated": 4502,
-    "events_7d": 52,
-    "events_prev_7d": 59,
+    "events_total": 1566,
+    "events_unlocated": 4518,
+    "events_7d": 53,
+    "events_prev_7d": 53,
     "hottest_place": "Kyiv"
   },
   "daily": [
@@ -1875,45 +1875,24 @@
     },
     {
       "date": "2027-01-01",
-      "total": 3,
-      "strike": 0,
+      "total": 4,
+      "strike": 1,
       "ground": 2,
+      "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": false
+    },
+    {
+      "date": "2027-01-02",
+      "total": 2,
+      "strike": 1,
+      "ground": 0,
       "infrastructure": 1,
       "air_defense": 0,
       "anomaly": false
     }
   ],
   "events": [
-    {
-      "date": "2026-09-02",
-      "type": "strike",
-      "place": "Kyiv",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "title": "Putin Claims Ukraine Will ‘Crumble,’ Threatens Massive Energy Strikes and Rules Out Talks With ‘Terrorists’",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wNzkzVW5nM3NSN29KM3ZCYlJhQ2VubjlRMFV3ZGNFOU1wMGlBaC0wbGJSTFRvMWFsUnVnVnYzZ3ZlWU1ZTnRtcTBCQQ?oc=5"
-    },
-    {
-      "date": "2026-09-02",
-      "type": "strike",
-      "place": "Moscow",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "title": "Zelensky Claims Ukrainian Drones Have ‘Effectively Closed’ Russian Airspace",
-      "source": "The Moscow Times",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGFROUE1dFRtNnVBUHV4VkZDZkFPUzVJZEoxbzlYeUZMQ053MGdxd0I4NVBpSy1pQTBRWDZKRHF1UDRpOWN5Vnd1dnFoRkEwSUo1Q1BUNW85ZnUzclJ5TW92a3lyMXNvOTNScE1zdHFBSVJBcl9OQ3NXZmF3VFZxRjhZVlRGVXM4TGpyaGc1YTI4OUVSNjVFc1pqRlpoekVNYmxsanFmMG53c0VOd2ZOM0VrZDk3VmNzekE0SGk0dw?oc=5"
-    },
-    {
-      "date": "2026-09-02",
-      "type": "strike",
-      "place": "Moscow",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "title": "Ukraine war live: Moscow threatens direct strike on Germany as tensions escalate",
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNclRTZWlFaWQ2UXBmYnFSS1kwNlJncEx3ZGFITGJ5dEVDblpMZ3VCUmxoZ0thWVhxUmhjN2QyQzRVajNBMlZlaFBJU2hvMkZwN2R4Mzc5bE91endBYzluWldXenExWndDUWRxY0hiNG1RVWo3ekNvUkZXbGNaVWVYSXE1aDhPQjJpdXN6NnFpVVlNRHhqdDdpQkt5cHpGdTVLVmY3bmpGczFlbE5pcUx5bQ?oc=5"
-    },
     {
       "date": "2026-09-02",
       "type": "strike",
@@ -10883,16 +10862,46 @@
       "title": "Russia violated new year ceasefire killing six people, says Ukraine",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Kyiv",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Moscow",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "title": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "infrastructure",
+      "place": "Sloviansk",
+      "lat": 48.8532,
+      "lon": 37.6045,
+      "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends"
     }
   ],
   "top_places": [
     {
       "place": "Kyiv",
-      "count": 105
+      "count": 101
     },
     {
       "place": "Zaporizhzhia",
-      "count": 28
+      "count": 27
     },
     {
       "place": "Moscow",
@@ -10904,7 +10913,7 @@
     },
     {
       "place": "Kharkiv",
-      "count": 5
+      "count": 4
     },
     {
       "place": "Dnipro",

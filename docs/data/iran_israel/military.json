@@ -1,6 +1,6 @@
 {
   "id": "iran_israel",
-  "updated": "2027-01-01T19:52:25+00:00",
+  "updated": "2027-01-02T06:14:18+00:00",
   "balance": {
     "as_of": "2025",
     "source": "Estimaciones abiertas (IISS Military Balance / SIPRI, aprox.)",
@@ -38,13 +38,13 @@
   },
   "window": {
     "from": "2026-02-27",
-    "to": "2027-01-01"
+    "to": "2027-01-02"
   },
   "kpis": {
-    "events_total": 803,
-    "events_unlocated": 4280,
-    "events_7d": 34,
-    "events_prev_7d": 42,
+    "events_total": 820,
+    "events_unlocated": 4346,
+    "events_7d": 50,
+    "events_prev_7d": 41,
     "hottest_place": "Strait of Hormuz"
   },
   "daily": [
@@ -1607,12 +1607,21 @@
     },
     {
       "date": "2027-01-01",
-      "total": 4,
-      "strike": 4,
+      "total": 9,
+      "strike": 9,
       "ground": 0,
       "infrastructure": 0,
       "air_defense": 0,
       "anomaly": false
+    },
+    {
+      "date": "2027-01-02",
+      "total": 12,
+      "strike": 11,
+      "ground": 0,
+      "infrastructure": 1,
+      "air_defense": 0,
+      "anomaly": true
     }
   ],
   "events": [
@@ -9375,6 +9384,176 @@
       "title": "Officials: Israel cannot strike Iran alone if US opts against military action",
       "source": "The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dElXOTlFcEcxRlhmU0NIN3ZoN0RsNUplR3R0MnFCaXpPbUVBS3FjdmdGTzBqMWdHX01lcFNDd1dRek1KazJKLW1hTGJ6YUtiVEhVUWpPQkEybjhwd0RmWUFKMms5Z0tDWlpEUFBB?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Jerusalem",
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "title": "Israel closes airspace, suspends flights as sirens sound nationwide amid Iran strikes",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93dGRReld1Q3FVNVVSLVR2X3JKWkZSTmFqaGFjd2taTmRLUGI4YkhLUzZtalJnUHVVNGhLWmQydjJubW1abHppRlhjbklXczF4Q1dUY0VlWGsxUHRq?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Tel Aviv",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "title": "Tel Aviv under attack after joint US-Israel strikes on Iran",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RbWJNM0VlNjVVNzhYQ0huVFBScDNielNVRUNaZkoxQW1nMGExMjViWE9sQU85UUczNmFEZjdwbU8tXzNkSUVjcXpNM1pjUkpDS2hOaWdB?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Mashhad",
+      "lat": 36.2605,
+      "lon": 59.6168,
+      "title": "Joint US-Israel strikes on Iran's Mashhad target Supreme Leader Mojtaba Khamenei",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NT1NwSUd0MDdoRDFNWlRvLWRnMG5LQnl1VHNxUWJ0WTR2SlVoZXI0S3kwYXREeEQ1UDdYbVpiU0xnbjQ2ZWVMaWpCWUZ0VVVOVkdUS2c1bUY4Z041ekZDbUkwd2M4dTlDRFE?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "strike",
+      "place": "Tel Aviv",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "title": "Iran fires missiles after new joint US-Israeli attack",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
+      "source": "Oregon Public Broadcasting - OPB",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd3pES0UtV2RsejdYc093YkE2OS1FT1hab2JITUl0TURUb1VyNVlWNUdVeFZyUDlQWUk2bEs3VVdGRHpuT0ExbG1LeVZleXlJbElUVmY4VGdGSVRDMkFJZzNSb2JIYmRvd1hRQVB1dll5bV9UZmdYcDVFcHlqTnZLQkR0Z1diWHhHdzV0WjJ0VGtvSHdxNjdIUXFJVVVpaXNpc1RBZUxGYkZHQWpoV1psRzFDdlFIRHlmaDRKT3k1RXFDYXAxVkZNMUt4UDR5TVhG?oc=5"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2V1eklCbzYxOHl5RWVKRUphMVd6ZWVXeXNMb1hTa1hOS295Q2k4UnMzUFpjUlZBZkhjbzBPcTNfUVZ0RkxuNXp2M1JraGU5OVh5eWN1R0RMa0gydVo5aUFTX1A1VE4ydFZlTHd4Ylh3d0Y5ZjVXZnIweGE0ajVSWDlMUTUzNWV4RHpXZHJBRHB1eVhCcXBRYnlscXdBR01uU0tISDlUWmVUdG4wVkJVT1NoZ2pkZw?oc=5"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Tel Aviv",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGgxblVHWko3NXducEJEbFRwcjluMk1scFREVXp1bER6c2Jfa1cycGUtOGVFRVRVNS1GUlBiOFRWUUdiR09LdmZUSGZVbmtjOVNkSVFrR3phNmctMklrLUsyRjRTdjFBMWhKaXE5QnU3M1RnX05DcmppZlNsaEpGQlY1RkRZM2lGZEFnQ2JBZU8ydmNoYldoTDVWWdIBoAFBVV95cUxQYl9iZGVRWEFQWkp0S1JKVjBVT0h4NDBDSnFqeGNRVU0xQTE1Q1U5Rmt1azBITmg1Mm04MEJMTlVQdlkwSm9OOHdkTUw5bTV2SVI3bFZvaVF3RG5UZjlzc0VnS3NsS0JPLVY0bHNyZnNEdXgzMkNpdTI1eUFwa3JGRnhBOWVpbWw3anhQWmJxd2xvRktEMFRnSm1HZ05oVkVk?oc=5"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Fordow",
+      "lat": 34.8845,
+      "lon": 50.9955,
+      "title": "Israel, US strike Iran; Fordow nuclear facility hit, Khamenei's fate unclear",
+      "source": "Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zSG9qeUFsME1NcUhrX1ozUGhuRWxyMnAtaU5vbkFDOU1pS01zRGctNVJnLWx4YTFPUENHYVhoNVEwaVpnTExmcURHTXhfbzJNZk92bU93?oc=5"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "Trump’s fresh attempt to wipe our Iran’s leadership appears to be a second stab at the same goal",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Mashhad",
+      "lat": 36.2605,
+      "lon": 59.6168,
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "infrastructure",
+      "place": "Isfahan",
+      "lat": 32.6546,
+      "lon": 51.668,
+      "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Tehran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "title": "US and Israel attack Iran again: What we know so far",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Mashhad",
+      "lat": 36.2605,
+      "lon": 59.6168,
+      "title": "Eyewitness captures moment US-Israel strike hits Iran",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Baghdad",
+      "lat": 33.3152,
+      "lon": 44.3661,
+      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "strike",
+      "place": "Tel Aviv",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss"
     }
   ],
   "top_places": [
@@ -9384,7 +9563,7 @@
     },
     {
       "place": "Tehran",
-      "count": 29
+      "count": 33
     },
     {
       "place": "Jerusalem",
@@ -9395,11 +9574,15 @@
       "count": 18
     },
     {
-      "place": "Doha",
-      "count": 4
+      "place": "Tel Aviv",
+      "count": 6
     },
     {
       "place": "Baghdad",
+      "count": 5
+    },
+    {
+      "place": "Doha",
       "count": 4
     },
     {
@@ -9407,16 +9590,12 @@
       "count": 3
     },
     {
+      "place": "Mashhad",
+      "count": 3
+    },
+    {
       "place": "Sanaa",
       "count": 2
-    },
-    {
-      "place": "Tel Aviv",
-      "count": 2
-    },
-    {
-      "place": "Tabriz",
-      "count": 1
     }
   ],
   "losses": null
